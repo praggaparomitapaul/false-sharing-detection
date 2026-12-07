@@ -1,0 +1,4 @@
+name,threads,runs,decision_tree,decision_tree_votes,decision_tree_mean_p_fs,random_forest,random_forest_votes,random_forest_mean_p_fs,expected
+linear_regression-pthread,2,3,good,good:3,0.0,good,good:3,0.0,fs_reported
+linear_regression-pthread,4,3,good,good:3,0.0,good,good:3,0.0,fs_reported
+linear_regression-pthread,8,3,good,good:3,0.0,good,good:3,0.0,fs_reported

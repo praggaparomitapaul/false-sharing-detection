@@ -1,0 +1,10 @@
+name,app,version,threads,repeat,rc,time_s,expected,args,instructions,cycles,l2_request_g1.rd_blk_x,ls_dmnd_fills_from_sys.int_cache,ls_mab_alloc.stores,pct_instructions,pct_cycles,pct_l2_request_g1.rd_blk_x,pct_ls_dmnd_fills_from_sys.int_cache,pct_ls_mab_alloc.stores
+linear_regression-pthread,linear_regression,pthread,2,0,0,0.3647,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,10029231354,2348832341,106333,50101,158251,100.0,100.0,100.0,100.0,100.0
+linear_regression-pthread,linear_regression,pthread,2,1,0,0.3459,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,10024834474,2320730320,106159,56006,132318,100.0,100.0,100.0,100.0,100.0
+linear_regression-pthread,linear_regression,pthread,2,2,0,0.3403,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,10024844255,2316224033,101618,69911,132707,100.0,100.0,100.0,100.0,100.0
+linear_regression-pthread,linear_regression,pthread,4,0,0,0.1875,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,10026393663,2324440439,104422,61178,145376,100.0,100.0,100.0,100.0,100.0
+linear_regression-pthread,linear_regression,pthread,4,1,0,0.1899,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,10024955243,2318132298,103564,69197,134747,100.0,100.0,100.0,100.0,100.0
+linear_regression-pthread,linear_regression,pthread,4,2,0,0.1911,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,10024853020,2316356429,105525,75563,134169,100.0,100.0,100.0,100.0,100.0
+linear_regression-pthread,linear_regression,pthread,8,0,0,0.1187,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,10025349292,2323213325,108843,64197,137164,100.0,100.0,100.0,100.0,100.0
+linear_regression-pthread,linear_regression,pthread,8,1,0,0.1172,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,10025423637,2323289841,109839,64743,136955,100.0,100.0,100.0,100.0,100.0
+linear_regression-pthread,linear_regression,pthread,8,2,0,0.1162,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,10025568688,2324118229,109994,68547,138938,100.0,100.0,100.0,100.0,100.0

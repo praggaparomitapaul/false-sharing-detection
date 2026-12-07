@@ -1,0 +1,18 @@
+# compiled / generated files (rebuild with: make kernels, make partb, ./llvm-pass/build.sh)
+kernels/bin_train/
+kernels/bin_partb/
+kernels/src/
+llvm-pass/build/
+__pycache__/
+*.o
+
+# downloaded benchmark: get it with phoenix/setup_phoenix.sh
+# (our changes to it are saved in phoenix/phoenix-changes.patch)
+third_party/
+
+# large generated inputs and scratch files
+phoenix/inputs/
+results/phoenix_scratch/
+results/lr_opt/
+*.tar.gz
+*.zip

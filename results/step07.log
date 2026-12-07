@@ -1,0 +1,174 @@
+nohup: ignoring input
+found 21 Phoenix executables
+histogram                    threads=2    rep=0 rc=0 0.08s
+histogram                    threads=2    rep=1 rc=0 0.06s
+histogram                    threads=2    rep=2 rc=0 0.05s
+histogram                    threads=4    rep=0 rc=0 0.05s
+histogram                    threads=4    rep=1 rc=0 0.05s
+histogram                    threads=4    rep=2 rc=0 0.04s
+histogram                    threads=8    rep=0 rc=0 0.05s
+histogram                    threads=8    rep=1 rc=0 0.05s
+histogram                    threads=8    rep=2 rc=0 0.05s
+histogram-pthread            threads=2    rep=0 rc=0 0.12s
+histogram-pthread            threads=2    rep=1 rc=0 0.12s
+histogram-pthread            threads=2    rep=2 rc=0 0.11s
+histogram-pthread            threads=4    rep=0 rc=0 0.11s
+histogram-pthread            threads=4    rep=1 rc=0 0.11s
+histogram-pthread            threads=4    rep=2 rc=0 0.11s
+histogram-pthread            threads=8    rep=0 rc=0 0.11s
+histogram-pthread            threads=8    rep=1 rc=0 0.11s
+histogram-pthread            threads=8    rep=2 rc=0 0.11s
+histogram-seq                threads=1    rep=0 rc=0 0.04s
+histogram-seq                threads=1    rep=1 rc=0 0.04s
+histogram-seq                threads=1    rep=2 rc=0 0.04s
+kmeans                       threads=2    rep=0 rc=0 11.39s
+kmeans                       threads=2    rep=1 rc=0 11.38s
+kmeans                       threads=2    rep=2 rc=0 11.39s
+kmeans                       threads=4    rep=0 rc=0 6.26s
+kmeans                       threads=4    rep=1 rc=0 6.27s
+kmeans                       threads=4    rep=2 rc=0 6.24s
+kmeans                       threads=8    rep=0 rc=0 3.59s
+kmeans                       threads=8    rep=1 rc=0 3.61s
+kmeans                       threads=8    rep=2 rc=0 3.63s
+kmeans-pthread               threads=2    rep=0 rc=0 11.48s
+kmeans-pthread               threads=2    rep=1 rc=0 11.46s
+kmeans-pthread               threads=2    rep=2 rc=0 11.45s
+kmeans-pthread               threads=4    rep=0 rc=0 7.01s
+kmeans-pthread               threads=4    rep=1 rc=0 6.05s
+kmeans-pthread               threads=4    rep=2 rc=0 5.80s
+kmeans-pthread               threads=8    rep=0 rc=0 3.18s
+kmeans-pthread               threads=8    rep=1 rc=0 3.18s
+kmeans-pthread               threads=8    rep=2 rc=0 3.17s
+kmeans-seq                   threads=1    rep=0 rc=0 22.80s
+kmeans-seq                   threads=1    rep=1 rc=0 22.76s
+kmeans-seq                   threads=1    rep=2 rc=0 22.80s
+linear_regression            threads=2    rep=0 rc=0 0.09s
+linear_regression            threads=2    rep=1 rc=0 0.08s
+linear_regression            threads=2    rep=2 rc=0 0.08s
+linear_regression            threads=4    rep=0 rc=0 0.06s
+linear_regression            threads=4    rep=1 rc=0 0.06s
+linear_regression            threads=4    rep=2 rc=0 0.06s
+linear_regression            threads=8    rep=0 rc=0 0.05s
+linear_regression            threads=8    rep=1 rc=0 0.05s
+linear_regression            threads=8    rep=2 rc=0 0.05s
+linear_regression-pthread    threads=2    rep=0 rc=0 0.08s
+linear_regression-pthread    threads=2    rep=1 rc=0 0.08s
+linear_regression-pthread    threads=2    rep=2 rc=0 0.08s
+linear_regression-pthread    threads=4    rep=0 rc=0 0.06s
+linear_regression-pthread    threads=4    rep=1 rc=0 0.05s
+linear_regression-pthread    threads=4    rep=2 rc=0 0.06s
+linear_regression-pthread    threads=8    rep=0 rc=0 0.04s
+linear_regression-pthread    threads=8    rep=1 rc=0 0.04s
+linear_regression-pthread    threads=8    rep=2 rc=0 0.04s
+linear_regression-seq        threads=1    rep=0 rc=0 0.12s
+linear_regression-seq        threads=1    rep=1 rc=0 0.12s
+linear_regression-seq        threads=1    rep=2 rc=0 0.12s
+matrix_multiply              threads=2    rep=0 rc=0 0.39s
+matrix_multiply              threads=2    rep=1 rc=0 0.39s
+matrix_multiply              threads=2    rep=2 rc=0 0.39s
+matrix_multiply              threads=4    rep=0 rc=0 0.22s
+matrix_multiply              threads=4    rep=1 rc=0 0.22s
+matrix_multiply              threads=4    rep=2 rc=0 0.21s
+matrix_multiply              threads=8    rep=0 rc=0 0.13s
+matrix_multiply              threads=8    rep=1 rc=0 0.13s
+matrix_multiply              threads=8    rep=2 rc=0 0.13s
+matrix_multiply-pthread      threads=2    rep=0 rc=0 2.26s
+matrix_multiply-pthread      threads=2    rep=1 rc=0 2.27s
+matrix_multiply-pthread      threads=2    rep=2 rc=0 2.25s
+matrix_multiply-pthread      threads=4    rep=0 rc=0 2.04s
+matrix_multiply-pthread      threads=4    rep=1 rc=0 2.06s
+matrix_multiply-pthread      threads=4    rep=2 rc=0 2.05s
+matrix_multiply-pthread      threads=8    rep=0 rc=0 1.96s
+matrix_multiply-pthread      threads=8    rep=1 rc=0 1.99s
+matrix_multiply-pthread      threads=8    rep=2 rc=0 1.96s
+matrix_multiply-seq          threads=1    rep=0 rc=0 1.77s
+matrix_multiply-seq          threads=1    rep=1 rc=0 1.72s
+matrix_multiply-seq          threads=1    rep=2 rc=0 1.73s
+pca                          threads=2    rep=0 rc=0 1.52s
+pca                          threads=2    rep=1 rc=0 1.54s
+pca                          threads=2    rep=2 rc=0 1.52s
+pca                          threads=4    rep=0 rc=0 0.94s
+pca                          threads=4    rep=1 rc=0 0.96s
+pca                          threads=4    rep=2 rc=0 0.96s
+pca                          threads=8    rep=0 rc=0 0.81s
+pca                          threads=8    rep=1 rc=0 0.81s
+pca                          threads=8    rep=2 rc=0 0.80s
+pca-pthread                  threads=2    rep=0 rc=0 1.00s
+pca-pthread                  threads=2    rep=1 rc=0 1.03s
+pca-pthread                  threads=2    rep=2 rc=0 1.01s
+pca-pthread                  threads=4    rep=0 rc=0 0.79s
+pca-pthread                  threads=4    rep=1 rc=0 0.79s
+pca-pthread                  threads=4    rep=2 rc=0 0.78s
+pca-pthread                  threads=8    rep=0 rc=0 0.66s
+pca-pthread                  threads=8    rep=1 rc=0 0.67s
+pca-pthread                  threads=8    rep=2 rc=0 0.66s
+pca-seq                      threads=1    rep=0 rc=0 1.42s
+pca-seq                      threads=1    rep=1 rc=0 1.41s
+pca-seq                      threads=1    rep=2 rc=0 1.41s
+string_match                 threads=2    rep=0 rc=0 0.52s
+string_match                 threads=2    rep=1 rc=0 0.52s
+string_match                 threads=2    rep=2 rc=0 0.52s
+string_match                 threads=4    rep=0 rc=0 0.29s
+string_match                 threads=4    rep=1 rc=0 0.29s
+string_match                 threads=4    rep=2 rc=0 0.30s
+string_match                 threads=8    rep=0 rc=0 0.18s
+string_match                 threads=8    rep=1 rc=0 0.18s
+string_match                 threads=8    rep=2 rc=0 0.18s
+string_match-pthread         threads=2    rep=0 rc=0 0.48s
+string_match-pthread         threads=2    rep=1 rc=0 0.47s
+string_match-pthread         threads=2    rep=2 rc=0 0.48s
+string_match-pthread         threads=4    rep=0 rc=0 0.26s
+string_match-pthread         threads=4    rep=1 rc=0 0.26s
+string_match-pthread         threads=4    rep=2 rc=0 0.26s
+string_match-pthread         threads=8    rep=0 rc=0 0.15s
+string_match-pthread         threads=8    rep=1 rc=0 0.15s
+string_match-pthread         threads=8    rep=2 rc=0 0.15s
+string_match-seq             threads=1    rep=0 rc=0 0.99s
+string_match-seq             threads=1    rep=1 rc=0 0.99s
+string_match-seq             threads=1    rep=2 rc=0 0.98s
+word_count                   threads=2    rep=0 rc=0 0.92s
+word_count                   threads=2    rep=1 rc=0 0.92s
+word_count                   threads=2    rep=2 rc=0 0.91s
+word_count                   threads=4    rep=0 rc=0 0.61s
+word_count                   threads=4    rep=1 rc=0 0.59s
+word_count                   threads=4    rep=2 rc=0 0.61s
+word_count                   threads=8    rep=0 rc=0 0.57s
+word_count                   threads=8    rep=1 rc=0 0.58s
+word_count                   threads=8    rep=2 rc=0 0.56s
+word_count-pthread           threads=2    rep=0 rc=0 1.53s
+word_count-pthread           threads=2    rep=1 rc=0 1.51s
+word_count-pthread           threads=2    rep=2 rc=0 1.52s
+word_count-pthread           threads=4    rep=0 rc=0 0.82s
+word_count-pthread           threads=4    rep=1 rc=0 0.81s
+word_count-pthread           threads=4    rep=2 rc=0 0.81s
+word_count-pthread           threads=8    rep=0 rc=0 0.46s
+word_count-pthread           threads=8    rep=1 rc=0 0.47s
+word_count-pthread           threads=8    rep=2 rc=0 0.46s
+word_count-seq               threads=1    rep=0 rc=0 3.44s
+word_count-seq               threads=1    rep=1 rc=0 3.40s
+word_count-seq               threads=1    rep=2 rc=0 3.39s
+wrote /home/Students/epd38/fs_project/results/phoenix_runs.csv
+                     name  runs decision_tree decision_tree_votes  decision_tree_mean_p_fs random_forest random_forest_votes  random_forest_mean_p_fs      expected
+                histogram     9        bad_ma            bad_ma:9                      0.0        bad_ma            bad_ma:9                    0.003 none_reported
+        histogram-pthread     9        bad_ma     bad_ma:6 good:3                      0.0        bad_ma     bad_ma:6 good:3                    0.010 none_reported
+            histogram-seq     3          good              good:3                      0.0          good              good:3                    0.000 no_fs_1thread
+                   kmeans     9          good              good:9                      0.0          good              good:9                    0.000 none_reported
+           kmeans-pthread     9          good              good:9                      0.0          good              good:9                    0.000 none_reported
+               kmeans-seq     3          good              good:3                      0.0          good              good:3                    0.000 no_fs_1thread
+        linear_regression     9          good              good:9                      0.0          good              good:9                    0.000   fs_reported
+linear_regression-pthread     9          good              good:9                      0.0          good              good:9                    0.000   fs_reported
+    linear_regression-seq     3          good              good:3                      0.0          good              good:3                    0.000 no_fs_1thread
+          matrix_multiply     9        bad_ma            bad_ma:9                      0.0        bad_ma            bad_ma:9                    0.000 none_reported
+  matrix_multiply-pthread     9        bad_ma            bad_ma:9                      0.0        bad_ma            bad_ma:9                    0.000 none_reported
+      matrix_multiply-seq     3          good              good:3                      0.0          good              good:3                    0.000 no_fs_1thread
+                      pca     9        bad_ma            bad_ma:9                      0.0        bad_ma            bad_ma:9                    0.000 none_reported
+              pca-pthread     9          good     good:6 bad_ma:3                      0.0          good              good:9                    0.000 none_reported
+                  pca-seq     3          good              good:3                      0.0          good              good:3                    0.000 no_fs_1thread
+             string_match     9          good              good:9                      0.0          good              good:9                    0.000 none_reported
+     string_match-pthread     9          good              good:9                      0.0          good              good:9                    0.000 none_reported
+         string_match-seq     3          good              good:3                      0.0          good              good:3                    0.000 no_fs_1thread
+               word_count     9        bad_fs            bad_fs:9                      1.0        bad_fs            bad_fs:9                    0.706 none_reported
+       word_count-pthread     9        bad_ma            bad_ma:9                      0.0        bad_ma            bad_ma:9                    0.009 none_reported
+           word_count-seq     3        bad_ma            bad_ma:3                      0.0        bad_ma            bad_ma:3                    0.000 no_fs_1thread
+
+wrote results/phoenix_runs_pred.csv

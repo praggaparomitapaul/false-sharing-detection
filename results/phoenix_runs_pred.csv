@@ -1,0 +1,22 @@
+name,runs,decision_tree,decision_tree_votes,decision_tree_mean_p_fs,random_forest,random_forest_votes,random_forest_mean_p_fs,expected
+histogram,9,bad_ma,bad_ma:9,0.0,bad_ma,bad_ma:9,0.003,none_reported
+histogram-pthread,9,bad_ma,bad_ma:6 good:3,0.0,bad_ma,bad_ma:6 good:3,0.01,none_reported
+histogram-seq,3,good,good:3,0.0,good,good:3,0.0,no_fs_1thread
+kmeans,9,good,good:9,0.0,good,good:9,0.0,none_reported
+kmeans-pthread,9,good,good:9,0.0,good,good:9,0.0,none_reported
+kmeans-seq,3,good,good:3,0.0,good,good:3,0.0,no_fs_1thread
+linear_regression,9,good,good:9,0.0,good,good:9,0.0,fs_reported
+linear_regression-pthread,9,good,good:9,0.0,good,good:9,0.0,fs_reported
+linear_regression-seq,3,good,good:3,0.0,good,good:3,0.0,no_fs_1thread
+matrix_multiply,9,bad_ma,bad_ma:9,0.0,bad_ma,bad_ma:9,0.0,none_reported
+matrix_multiply-pthread,9,bad_ma,bad_ma:9,0.0,bad_ma,bad_ma:9,0.0,none_reported
+matrix_multiply-seq,3,good,good:3,0.0,good,good:3,0.0,no_fs_1thread
+pca,9,bad_ma,bad_ma:9,0.0,bad_ma,bad_ma:9,0.0,none_reported
+pca-pthread,9,good,good:6 bad_ma:3,0.0,good,good:9,0.0,none_reported
+pca-seq,3,good,good:3,0.0,good,good:3,0.0,no_fs_1thread
+string_match,9,good,good:9,0.0,good,good:9,0.0,none_reported
+string_match-pthread,9,good,good:9,0.0,good,good:9,0.0,none_reported
+string_match-seq,3,good,good:3,0.0,good,good:3,0.0,no_fs_1thread
+word_count,9,bad_fs,bad_fs:9,1.0,bad_fs,bad_fs:9,0.706,none_reported
+word_count-pthread,9,bad_ma,bad_ma:9,0.0,bad_ma,bad_ma:9,0.009,none_reported
+word_count-seq,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,no_fs_1thread

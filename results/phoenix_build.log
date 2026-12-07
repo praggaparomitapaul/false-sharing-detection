@@ -1,0 +1,308 @@
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c map_reduce.c -o map_reduce.o -I../include
+map_reduce.c: In function ‘start_workers’:
+map_reduce.c:567:21: warning: variable ‘ret_val’ set but not used [-Wunused-but-set-variable]
+  567 |     intptr_t        ret_val;
+      |                     ^~~~~~~
+map_reduce.c: In function ‘map_worker_do_next_task’:
+map_reduce.c:684:21: warning: variable ‘oneOutputQueuePerMapTask’ set but not used [-Wunused-but-set-variable]
+  684 |     bool            oneOutputQueuePerMapTask;
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~
+map_reduce.c:680:21: warning: variable ‘alloc_len’ set but not used [-Wunused-but-set-variable]
+  680 |     int             alloc_len;
+      |                     ^~~~~~~~~
+In file included from map_reduce.c:54:
+map_reduce.c: At top level:
+locality.h:33:12: warning: inline function ‘loc_mem_to_lgrp’ declared but never defined
+   33 | inline int loc_mem_to_lgrp (void *);
+      |            ^~~~~~~~~~~~~~~
+locality.h:32:12: warning: inline function ‘loc_get_lgrp’ declared but never defined
+   32 | inline int loc_get_lgrp ();
+      |            ^~~~~~~~~~~~
+locality.h:31:12: warning: inline function ‘loc_get_num_lgrps’ declared but never defined
+   31 | inline int loc_get_num_lgrps ();
+      |            ^~~~~~~~~~~~~~~~~
+locality.h:30:12: warning: inline function ‘loc_get_lgrp_size’ declared but never defined
+   30 | inline int loc_get_lgrp_size ();
+      |            ^~~~~~~~~~~~~~~~~
+In file included from map_reduce.c:53:
+iterator.h:49:12: warning: inline function ‘iter_add’ declared but never defined
+   49 | inline int iter_add (struct iterator_t *, keyvals_t *);
+      |            ^~~~~~~~
+iterator.h:47:13: warning: inline function ‘iter_finalize’ declared but never defined
+   47 | inline void iter_finalize (struct iterator_t *);
+      |             ^~~~~~~~~~~~~
+iterator.h:46:12: warning: inline function ‘iter_next_list’ declared but never defined
+   46 | inline int iter_next_list (struct iterator_t *, keyvals_t **);
+      |            ^~~~~~~~~~~~~~
+iterator.h:45:13: warning: inline function ‘iter_rewind’ declared but never defined
+   45 | inline void iter_rewind (struct iterator_t *);
+      |             ^~~~~~~~~~~
+iterator.h:44:13: warning: inline function ‘iter_reset’ declared but never defined
+   44 | inline void iter_reset (struct iterator_t *);
+      |             ^~~~~~~~~~
+iterator.h:43:12: warning: inline function ‘iter_init’ declared but never defined
+   43 | inline int iter_init (struct iterator_t *, int);
+      |            ^~~~~~~~~
+In file included from map_reduce.c:46:
+processor.h:36:19: warning: inline function ‘proc_get_cpuid’ declared but never defined
+   36 | extern inline int proc_get_cpuid (void);
+      |                   ^~~~~~~~~~~~~~
+processor.h:35:20: warning: inline function ‘proc_is_available’ declared but never defined
+   35 | extern inline bool proc_is_available (int cpu_id);
+      |                    ^~~~~~~~~~~~~~~~~
+processor.h:34:19: warning: inline function ‘proc_unbind_thread’ declared but never defined
+   34 | extern inline int proc_unbind_thread ();
+      |                   ^~~~~~~~~~~~~~~~~~
+processor.h:33:19: warning: inline function ‘proc_bind_thread’ declared but never defined
+   33 | extern inline int proc_bind_thread (int cpu_id);
+      |                   ^~~~~~~~~~~~~~~~
+processor.h:32:19: warning: inline function ‘proc_get_num_cpus’ declared but never defined
+   32 | extern inline int proc_get_num_cpus (void);
+      |                   ^~~~~~~~~~~~~~~~~
+In file included from map_reduce.c:45:
+memory.h:38:13: warning: inline function ‘mem_free’ declared but never defined
+   38 | inline void mem_free (void *ptr);
+      |             ^~~~~~~~
+memory.h:37:14: warning: inline function ‘mem_memset’ declared but never defined
+   37 | inline void *mem_memset (void *s, int c, size_t n);
+      |              ^~~~~~~~~~
+memory.h:36:14: warning: inline function ‘mem_memcpy’ declared but never defined
+   36 | inline void *mem_memcpy (void *dest, const void *src, size_t size);
+      |              ^~~~~~~~~~
+memory.h:35:14: warning: inline function ‘mem_realloc’ declared but never defined
+   35 | inline void *mem_realloc (void *ptr, size_t size);
+      |              ^~~~~~~~~~~
+memory.h:34:14: warning: inline function ‘mem_calloc’ declared but never defined
+   34 | inline void *mem_calloc (size_t num, size_t size);
+      |              ^~~~~~~~~~
+memory.h:33:14: warning: inline function ‘mem_malloc_here’ declared but never defined
+   33 | inline void *mem_malloc_here (size_t size);
+      |              ^~~~~~~~~~~~~~~
+memory.h:32:14: warning: inline function ‘mem_malloc’ declared but never defined
+   32 | inline void *mem_malloc (size_t size);
+      |              ^~~~~~~~~~
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c memory.c -o memory.o -I../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c processor.c -o processor.o -I../include
+In file included from processor.c:47:
+memory.h:38:13: warning: inline function ‘mem_free’ declared but never defined
+   38 | inline void mem_free (void *ptr);
+      |             ^~~~~~~~
+memory.h:37:14: warning: inline function ‘mem_memset’ declared but never defined
+   37 | inline void *mem_memset (void *s, int c, size_t n);
+      |              ^~~~~~~~~~
+memory.h:36:14: warning: inline function ‘mem_memcpy’ declared but never defined
+   36 | inline void *mem_memcpy (void *dest, const void *src, size_t size);
+      |              ^~~~~~~~~~
+memory.h:35:14: warning: inline function ‘mem_realloc’ declared but never defined
+   35 | inline void *mem_realloc (void *ptr, size_t size);
+      |              ^~~~~~~~~~~
+memory.h:34:14: warning: inline function ‘mem_calloc’ declared but never defined
+   34 | inline void *mem_calloc (size_t num, size_t size);
+      |              ^~~~~~~~~~
+memory.h:33:14: warning: inline function ‘mem_malloc_here’ declared but never defined
+   33 | inline void *mem_malloc_here (size_t size);
+      |              ^~~~~~~~~~~~~~~
+memory.h:32:14: warning: inline function ‘mem_malloc’ declared but never defined
+   32 | inline void *mem_malloc (size_t size);
+      |              ^~~~~~~~~~
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c scheduler.c -o scheduler.o -I../include
+In file included from scheduler.c:31:
+processor.h:36:19: warning: inline function ‘proc_get_cpuid’ declared but never defined
+   36 | extern inline int proc_get_cpuid (void);
+      |                   ^~~~~~~~~~~~~~
+processor.h:35:20: warning: inline function ‘proc_is_available’ declared but never defined
+   35 | extern inline bool proc_is_available (int cpu_id);
+      |                    ^~~~~~~~~~~~~~~~~
+processor.h:34:19: warning: inline function ‘proc_unbind_thread’ declared but never defined
+   34 | extern inline int proc_unbind_thread ();
+      |                   ^~~~~~~~~~~~~~~~~~
+processor.h:33:19: warning: inline function ‘proc_bind_thread’ declared but never defined
+   33 | extern inline int proc_bind_thread (int cpu_id);
+      |                   ^~~~~~~~~~~~~~~~
+processor.h:32:19: warning: inline function ‘proc_get_num_cpus’ declared but never defined
+   32 | extern inline int proc_get_num_cpus (void);
+      |                   ^~~~~~~~~~~~~~~~~
+In file included from scheduler.c:30:
+locality.h:33:12: warning: inline function ‘loc_mem_to_lgrp’ declared but never defined
+   33 | inline int loc_mem_to_lgrp (void *);
+      |            ^~~~~~~~~~~~~~~
+locality.h:32:12: warning: inline function ‘loc_get_lgrp’ declared but never defined
+   32 | inline int loc_get_lgrp ();
+      |            ^~~~~~~~~~~~
+locality.h:31:12: warning: inline function ‘loc_get_num_lgrps’ declared but never defined
+   31 | inline int loc_get_num_lgrps ();
+      |            ^~~~~~~~~~~~~~~~~
+locality.h:30:12: warning: inline function ‘loc_get_lgrp_size’ declared but never defined
+   30 | inline int loc_get_lgrp_size ();
+      |            ^~~~~~~~~~~~~~~~~
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c synch.c -o synch.o -I../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c taskQ.c -o taskQ.o -I../include
+In file included from taskQ.c:37:
+locality.h:33:12: warning: inline function ‘loc_mem_to_lgrp’ declared but never defined
+   33 | inline int loc_mem_to_lgrp (void *);
+      |            ^~~~~~~~~~~~~~~
+locality.h:32:12: warning: inline function ‘loc_get_lgrp’ declared but never defined
+   32 | inline int loc_get_lgrp ();
+      |            ^~~~~~~~~~~~
+locality.h:31:12: warning: inline function ‘loc_get_num_lgrps’ declared but never defined
+   31 | inline int loc_get_num_lgrps ();
+      |            ^~~~~~~~~~~~~~~~~
+locality.h:30:12: warning: inline function ‘loc_get_lgrp_size’ declared but never defined
+   30 | inline int loc_get_lgrp_size ();
+      |            ^~~~~~~~~~~~~~~~~
+In file included from taskQ.c:33:
+memory.h:38:13: warning: inline function ‘mem_free’ declared but never defined
+   38 | inline void mem_free (void *ptr);
+      |             ^~~~~~~~
+memory.h:37:14: warning: inline function ‘mem_memset’ declared but never defined
+   37 | inline void *mem_memset (void *s, int c, size_t n);
+      |              ^~~~~~~~~~
+memory.h:36:14: warning: inline function ‘mem_memcpy’ declared but never defined
+   36 | inline void *mem_memcpy (void *dest, const void *src, size_t size);
+      |              ^~~~~~~~~~
+memory.h:35:14: warning: inline function ‘mem_realloc’ declared but never defined
+   35 | inline void *mem_realloc (void *ptr, size_t size);
+      |              ^~~~~~~~~~~
+memory.h:34:14: warning: inline function ‘mem_calloc’ declared but never defined
+   34 | inline void *mem_calloc (size_t num, size_t size);
+      |              ^~~~~~~~~~
+memory.h:33:14: warning: inline function ‘mem_malloc_here’ declared but never defined
+   33 | inline void *mem_malloc_here (size_t size);
+      |              ^~~~~~~~~~~~~~~
+memory.h:32:14: warning: inline function ‘mem_malloc’ declared but never defined
+   32 | inline void *mem_malloc (size_t size);
+      |              ^~~~~~~~~~
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c mcs.c -o mcs.o -I../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c pt_mutex.c -o pt_mutex.o -I../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c locality.c -o locality.o -I../include
+In file included from locality.c:32:
+processor.h:36:19: warning: inline function ‘proc_get_cpuid’ declared but never defined
+   36 | extern inline int proc_get_cpuid (void);
+      |                   ^~~~~~~~~~~~~~
+processor.h:35:20: warning: inline function ‘proc_is_available’ declared but never defined
+   35 | extern inline bool proc_is_available (int cpu_id);
+      |                    ^~~~~~~~~~~~~~~~~
+processor.h:34:19: warning: inline function ‘proc_unbind_thread’ declared but never defined
+   34 | extern inline int proc_unbind_thread ();
+      |                   ^~~~~~~~~~~~~~~~~~
+processor.h:33:19: warning: inline function ‘proc_bind_thread’ declared but never defined
+   33 | extern inline int proc_bind_thread (int cpu_id);
+      |                   ^~~~~~~~~~~~~~~~
+processor.h:32:19: warning: inline function ‘proc_get_num_cpus’ declared but never defined
+   32 | extern inline int proc_get_num_cpus (void);
+      |                   ^~~~~~~~~~~~~~~~~
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c iterator.c -o iterator.o -I../include
+In file included from iterator.c:30:
+memory.h:38:13: warning: inline function ‘mem_free’ declared but never defined
+   38 | inline void mem_free (void *ptr);
+      |             ^~~~~~~~
+memory.h:37:14: warning: inline function ‘mem_memset’ declared but never defined
+   37 | inline void *mem_memset (void *s, int c, size_t n);
+      |              ^~~~~~~~~~
+memory.h:36:14: warning: inline function ‘mem_memcpy’ declared but never defined
+   36 | inline void *mem_memcpy (void *dest, const void *src, size_t size);
+      |              ^~~~~~~~~~
+memory.h:35:14: warning: inline function ‘mem_realloc’ declared but never defined
+   35 | inline void *mem_realloc (void *ptr, size_t size);
+      |              ^~~~~~~~~~~
+memory.h:34:14: warning: inline function ‘mem_calloc’ declared but never defined
+   34 | inline void *mem_calloc (size_t num, size_t size);
+      |              ^~~~~~~~~~
+memory.h:33:14: warning: inline function ‘mem_malloc_here’ declared but never defined
+   33 | inline void *mem_malloc_here (size_t size);
+      |              ^~~~~~~~~~~~~~~
+memory.h:32:14: warning: inline function ‘mem_malloc’ declared but never defined
+   32 | inline void *mem_malloc (size_t size);
+      |              ^~~~~~~~~~
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c tpool.c -o tpool.o -I../include
+In file included from tpool.c:32:
+memory.h:38:13: warning: inline function ‘mem_free’ declared but never defined
+   38 | inline void mem_free (void *ptr);
+      |             ^~~~~~~~
+memory.h:37:14: warning: inline function ‘mem_memset’ declared but never defined
+   37 | inline void *mem_memset (void *s, int c, size_t n);
+      |              ^~~~~~~~~~
+memory.h:36:14: warning: inline function ‘mem_memcpy’ declared but never defined
+   36 | inline void *mem_memcpy (void *dest, const void *src, size_t size);
+      |              ^~~~~~~~~~
+memory.h:35:14: warning: inline function ‘mem_realloc’ declared but never defined
+   35 | inline void *mem_realloc (void *ptr, size_t size);
+      |              ^~~~~~~~~~~
+memory.h:34:14: warning: inline function ‘mem_calloc’ declared but never defined
+   34 | inline void *mem_calloc (size_t num, size_t size);
+      |              ^~~~~~~~~~
+memory.h:33:14: warning: inline function ‘mem_malloc_here’ declared but never defined
+   33 | inline void *mem_malloc_here (size_t size);
+      |              ^~~~~~~~~~~~~~~
+memory.h:32:14: warning: inline function ‘mem_malloc’ declared but never defined
+   32 | inline void *mem_malloc (size_t size);
+      |              ^~~~~~~~~~
+ar cr libphoenix.a map_reduce.o memory.o processor.o scheduler.o synch.o taskQ.o mcs.o pt_mutex.o locality.o iterator.o tpool.o
+ranlib libphoenix.a
+cp libphoenix.a ../lib
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c histogram.c -o histogram.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o histogram histogram.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c histogram-seq.c -o histogram-seq.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o histogram-seq histogram-seq.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c histogram-pthread.c -o histogram-pthread.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o histogram-pthread histogram-pthread.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c linear_regression.c -o linear_regression.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o linear_regression linear_regression.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c linear_regression-seq.c -o linear_regression-seq.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o linear_regression-seq linear_regression-seq.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c linear_regression-pthread.c -o linear_regression-pthread.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o linear_regression-pthread linear_regression-pthread.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c pca.c -o pca.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o pca pca.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c pca-seq.c -o pca-seq.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o pca-seq pca-seq.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c pca-pthread.c -o pca-pthread.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o pca-pthread pca-pthread.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c string_match.c -o string_match.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o string_match string_match.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c string_match-seq.c -o string_match-seq.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o string_match-seq string_match-seq.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c string_match-pthread.c -o string_match-pthread.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o string_match-pthread string_match-pthread.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c kmeans.c -o kmeans.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o kmeans kmeans.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c kmeans-seq.c -o kmeans-seq.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o kmeans-seq kmeans-seq.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c kmeans-pthread.c -o kmeans-pthread.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o kmeans-pthread kmeans-pthread.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c matrix_multiply.c -o matrix_multiply.o -I../../include
+matrix_multiply.c: In function ‘matrixmult_map’:
+matrix_multiply.c:146:21: warning: variable ‘y_loc’ set but not used [-Wunused-but-set-variable]
+  146 |     int i,j, x_loc, y_loc,value;
+      |                     ^~~~~
+matrix_multiply.c: In function ‘main’:
+matrix_multiply.c:247:17: warning: ignoring return value of ‘write’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  247 |                 write(fd_A,&value,sizeof(int));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+matrix_multiply.c:259:17: warning: ignoring return value of ‘write’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  259 |                 write(fd_B,&value,sizeof(int));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o matrix_multiply matrix_multiply.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c matrix_multiply-seq.c -o matrix_multiply-seq.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o matrix_multiply-seq matrix_multiply-seq.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c matrix_multiply-pthread.c -o matrix_multiply-pthread.o -I../../include
+matrix_multiply-pthread.c: In function ‘matrixmult_map’:
+matrix_multiply-pthread.c:130:21: warning: variable ‘y_loc’ set but not used [-Wunused-but-set-variable]
+  130 |     int i,j, x_loc, y_loc, value;
+      |                     ^~~~~
+matrix_multiply-pthread.c: In function ‘main’:
+matrix_multiply-pthread.c:217:29: warning: ignoring return value of ‘write’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  217 |                             write(fd_A,&value,sizeof(int));
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+matrix_multiply-pthread.c:229:29: warning: ignoring return value of ‘write’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  229 |                             write(fd_B,&value,sizeof(int));
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o matrix_multiply-pthread matrix_multiply-pthread.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c word_count.c -o word_count.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c sort.c -o sort.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o word_count word_count.o sort.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c word_count-pthread.c -o word_count-pthread.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c sort-pthread.c -o sort-pthread.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o word_count-pthread word_count-pthread.o sort-pthread.o -pthread -L../../lib -lphoenix
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -c word_count-seq.c -o word_count-seq.o -I../../include
+gcc -Wall -D_LINUX_  -O3 -fcommon -D__x86_64__ -o word_count-seq word_count-seq.o -pthread -L../../lib -lphoenix

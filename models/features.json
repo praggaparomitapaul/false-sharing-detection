@@ -1,0 +1,19 @@
+{
+ "events": [
+  "cycles",
+  "l2_request_g1.rd_blk_x",
+  "ls_dmnd_fills_from_sys.int_cache",
+  "ls_mab_alloc.stores"
+ ],
+ "features": [
+  "r_cycles",
+  "r_l2_request_g1.rd_blk_x",
+  "r_ls_dmnd_fills_from_sys.int_cache",
+  "r_ls_mab_alloc.stores"
+ ],
+ "classes": [
+  "bad_fs",
+  "bad_ma",
+  "good"
+ ]
+}

@@ -1,0 +1,126 @@
+diff --git a/phoenix-2.0/Defines.mk b/phoenix-2.0/Defines.mk
+index 477da45..c1a235a 100644
+--- a/phoenix-2.0/Defines.mk
++++ b/phoenix-2.0/Defines.mk
+@@ -38,7 +38,7 @@ ifeq ($(OSTYPE),Linux)
+ OS = -D_LINUX_
+ CC = gcc
+ #DEBUG = -g
+-CFLAGS = -Wall $(OS) $(DEBUG) -O3
++CFLAGS = -Wall $(OS) $(DEBUG) -O3 -fcommon
+ LIBS = -pthread
+ endif
+ 
+@@ -47,7 +47,7 @@ OS =  -D_SOLARIS_
+ #CC = cc
+ CC = gcc
+ #DEBUG = -g
+-CFLAGS = -Wall $(OS) $(DEBUG) -O3 -D_FILE_OFFSET_BITS=64
++CFLAGS = -Wall $(OS) $(DEBUG) -O3 -D_FILE_OFFSET_BITS=64 -fcommon
+ LIBS = -lm -lrt -lthread -lmtmalloc -llgrp
+ endif
+ 
+diff --git a/phoenix-2.0/tests/histogram/histogram-pthread.c b/phoenix-2.0/tests/histogram/histogram-pthread.c
+index 0120d35..13bfce7 100644
+--- a/phoenix-2.0/tests/histogram/histogram-pthread.c
++++ b/phoenix-2.0/tests/histogram/histogram-pthread.c
+@@ -205,7 +205,7 @@ int main(int argc, char *argv[]) {
+    pthread_attr_init(&attr);
+    pthread_attr_setscope(&attr, PTHREAD_SCOPE_SYSTEM);
+    
+-   CHECK_ERROR((num_procs = sysconf(_SC_NPROCESSORS_ONLN)) <= 0);
++   CHECK_ERROR((num_procs = (getenv("FS_NTHREADS") ? atoi(getenv("FS_NTHREADS")) : sysconf(_SC_NPROCESSORS_ONLN))) <= 0);
+    num_per_thread = num_pixels / num_procs;
+    excess = num_pixels % num_procs;
+    
+diff --git a/phoenix-2.0/tests/kmeans/kmeans-pthread.c b/phoenix-2.0/tests/kmeans/kmeans-pthread.c
+index b9c7c72..d4f2715 100644
+--- a/phoenix-2.0/tests/kmeans/kmeans-pthread.c
++++ b/phoenix-2.0/tests/kmeans/kmeans-pthread.c
+@@ -280,7 +280,7 @@ int main(int argc, char **argv)
+    
+    pthread_attr_init(&attr);
+    pthread_attr_setscope(&attr, PTHREAD_SCOPE_SYSTEM);
+-   CHECK_ERROR((num_procs = sysconf(_SC_NPROCESSORS_ONLN)) <= 0);
++   CHECK_ERROR((num_procs = (getenv("FS_NTHREADS") ? atoi(getenv("FS_NTHREADS")) : sysconf(_SC_NPROCESSORS_ONLN))) <= 0);
+       
+    CHECK_ERROR( (pid = (pthread_t *)malloc(sizeof(pthread_t) * num_procs)) == NULL);
+    
+diff --git a/phoenix-2.0/tests/linear_regression/linear_regression-pthread.c b/phoenix-2.0/tests/linear_regression/linear_regression-pthread.c
+index fc85f87..c39fa0d 100644
+--- a/phoenix-2.0/tests/linear_regression/linear_regression-pthread.c
++++ b/phoenix-2.0/tests/linear_regression/linear_regression-pthread.c
+@@ -115,7 +115,7 @@ int main(int argc, char *argv[])
+    CHECK_ERROR((fdata = mmap(0, finfo.st_size + 1, 
+       PROT_READ | PROT_WRITE, MAP_PRIVATE, fd, 0)) == NULL);
+ 
+-   CHECK_ERROR((num_procs = sysconf(_SC_NPROCESSORS_ONLN)) <= 0);
++   CHECK_ERROR((num_procs = (getenv("FS_NTHREADS") ? atoi(getenv("FS_NTHREADS")) : sysconf(_SC_NPROCESSORS_ONLN))) <= 0);
+    printf("The number of processors is %d\n\n", num_procs);
+ 
+    pthread_attr_init(&attr);
+diff --git a/phoenix-2.0/tests/matrix_multiply/matrix_multiply-pthread.c b/phoenix-2.0/tests/matrix_multiply/matrix_multiply-pthread.c
+index 0de5865..b8eedc8 100644
+--- a/phoenix-2.0/tests/matrix_multiply/matrix_multiply-pthread.c
++++ b/phoenix-2.0/tests/matrix_multiply/matrix_multiply-pthread.c
+@@ -78,7 +78,7 @@ void matrixmult_splitter(void *data_in)
+     assert(data->matrix_B);
+     assert(data->output);
+ 
+-    CHECK_ERROR((num_procs = sysconf(_SC_NPROCESSORS_ONLN)) <= 0);
++    CHECK_ERROR((num_procs = (getenv("FS_NTHREADS") ? atoi(getenv("FS_NTHREADS")) : sysconf(_SC_NPROCESSORS_ONLN))) <= 0);
+     dprintf("THe number of processors is %d\n", num_procs);
+ 
+     tid = (pthread_t *)MALLOC(num_procs * sizeof(pthread_t));
+diff --git a/phoenix-2.0/tests/pca/pca-pthread.c b/phoenix-2.0/tests/pca/pca-pthread.c
+index 97be95c..1de73a2 100644
+--- a/phoenix-2.0/tests/pca/pca-pthread.c
++++ b/phoenix-2.0/tests/pca/pca-pthread.c
+@@ -190,7 +190,7 @@ void pthread_mean() {
+    int i;
+    mean_arg_t *mean_args;
+ 
+-   CHECK_ERROR((num_procs = sysconf(_SC_NPROCESSORS_ONLN)) <= 0);
++   CHECK_ERROR((num_procs = (getenv("FS_NTHREADS") ? atoi(getenv("FS_NTHREADS")) : sysconf(_SC_NPROCESSORS_ONLN))) <= 0);
+    printf("The number of processors is %d\n", num_procs);
+ 
+    tid = (pthread_t *)MALLOC(num_procs * sizeof(pthread_t));
+diff --git a/phoenix-2.0/tests/string_match/string_match-pthread.c b/phoenix-2.0/tests/string_match/string_match-pthread.c
+index 654ff49..633850f 100644
+--- a/phoenix-2.0/tests/string_match/string_match-pthread.c
++++ b/phoenix-2.0/tests/string_match/string_match-pthread.c
+@@ -140,7 +140,7 @@ void string_match_splitter(void *data_in)
+     pthread_t * tid;
+     int i, num_procs;
+ 
+-    CHECK_ERROR((num_procs = sysconf(_SC_NPROCESSORS_ONLN)) <= 0);
++    CHECK_ERROR((num_procs = (getenv("FS_NTHREADS") ? atoi(getenv("FS_NTHREADS")) : sysconf(_SC_NPROCESSORS_ONLN))) <= 0);
+     printf("THe number of processors is %d\n", num_procs);
+ 
+     str_data_t * data = (str_data_t *)data_in; 
+diff --git a/phoenix-2.0/tests/word_count/sort-pthread.c b/phoenix-2.0/tests/word_count/sort-pthread.c
+index 55f2fdd..ca5ad31 100644
+--- a/phoenix-2.0/tests/word_count/sort-pthread.c
++++ b/phoenix-2.0/tests/word_count/sort-pthread.c
+@@ -71,7 +71,7 @@ void sort_pthreads(void *base, size_t num_elems, size_t width,
+    pthread_attr_t attr;
+    pthread_t * tid;
+ 
+-   CHECK_ERROR((num_procs = sysconf(_SC_NPROCESSORS_ONLN)) <= 0);
++   CHECK_ERROR((num_procs = (getenv("FS_NTHREADS") ? atoi(getenv("FS_NTHREADS")) : (getenv("FS_NTHREADS") ? atoi(getenv("FS_NTHREADS")) : sysconf(_SC_NPROCESSORS_ONLN)))) <= 0);
+    printf("THe number of processors is %d\n\n", num_procs);
+ 
+    tid = (pthread_t *)malloc(num_procs * sizeof(pthread_t)); 
+diff --git a/phoenix-2.0/tests/word_count/word_count-pthread.c b/phoenix-2.0/tests/word_count/word_count-pthread.c
+index b6ccebd..577a349 100644
+--- a/phoenix-2.0/tests/word_count/word_count-pthread.c
++++ b/phoenix-2.0/tests/word_count/word_count-pthread.c
+@@ -121,7 +121,7 @@ void wordcount_splitter(void *data_in)
+    pthread_t * tid;
+    int i,num_procs;
+ 
+-   CHECK_ERROR((num_procs = sysconf(_SC_NPROCESSORS_ONLN)) <= 0);
++   CHECK_ERROR((num_procs = (getenv("FS_NTHREADS") ? atoi(getenv("FS_NTHREADS")) : sysconf(_SC_NPROCESSORS_ONLN))) <= 0);
+    dprintf("THe number of processors is %d\n\n", num_procs);
+ 
+    wc_data_t * data = (wc_data_t *)data_in; 

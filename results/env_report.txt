@@ -1,0 +1,77 @@
+===== HOST =====
+brooks
+Mon Nov  9 03:32:36 PM CST 2026
+===== CPU =====
+Architecture:                            x86_64
+CPU(s):                                  128
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD EPYC 7V13 64-Core Processor
+CPU family:                              25
+Model:                                   1
+Thread(s) per core:                      1
+Core(s) per socket:                      64
+Socket(s):                               2
+L1d cache:                               4 MiB (128 instances)
+L2 cache:                                64 MiB (128 instances)
+L3 cache:                                512 MiB (16 instances)
+NUMA node(s):                            2
+NUMA node0 CPU(s):                       0-63
+NUMA node1 CPU(s):                       64-127
+cache line size (bytes): 64
+===== PERF =====
+perf_event_paranoid: -1
+/usr/bin/perf
+perf version 5.15.216
+--- basic perf stat test
+1092427,,cycles,376660,100.00,,
+783169,,instructions,376660,100.00,0.72,insn per cycle
+--- false-sharing related events in 'perf list'
+  ls_any_fills_from_sys.ext_cache_local             
+  ls_any_fills_from_sys.ext_cache_remote            
+  ls_any_fills_from_sys.int_cache                   
+  ls_any_fills_from_sys.lcl_l2                      
+  ls_any_fills_from_sys.mem_io_local                
+  ls_any_fills_from_sys.mem_io_remote               
+  ls_dmnd_fills_from_sys.ext_cache_local            
+  ls_dmnd_fills_from_sys.ext_cache_remote           
+  ls_dmnd_fills_from_sys.int_cache                  
+  ls_dmnd_fills_from_sys.lcl_l2                     
+  ls_dmnd_fills_from_sys.mem_io_local               
+  ls_dmnd_fills_from_sys.mem_io_remote              
+  ls_hw_pf_dc_fills.ext_cache_local                 
+  ls_hw_pf_dc_fills.ext_cache_remote                
+  ls_hw_pf_dc_fills.int_cache                       
+  ls_sw_pf_dc_fills.ext_cache_local                 
+  ls_sw_pf_dc_fills.ext_cache_remote                
+  ls_sw_pf_dc_fills.int_cache                       
+--- perf c2c test
+failed: memory events not supported
+===== COMPILERS =====
+clang: /usr/bin/clang
+gcc: /usr/bin/gcc
+opt: /usr/bin/opt
+llvm-config: /usr/bin/llvm-config
+cmake: /usr/bin/cmake
+tmux: /usr/bin/tmux
+screen: /usr/bin/screen
+Ubuntu clang version 14.0.0-1ubuntu1.1
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+versioned LLVM installs: /usr/bin/llvm-config-14 /usr/lib/llvm-14/bin/llvm-config 
+llvm-config --version: 14.0.0
+LLVM dev headers (PassPlugin.h): /usr/lib/llvm-14/include/llvm/Passes/PassPlugin.h
+clang OpenMP: OK
+gcc OpenMP: OK
+===== PYTHON =====
+/usr/bin/python3
+Python 3.10.12
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'sklearn'
+===== OTHER USERS / LOAD =====
+ 15:32:36 up 34 days,  1:53,  1 user,  load average: 0.06, 0.02, 0.00
+epd38    pts/0    147.26.231.153   15:32    1.00s  0.09s  0.02s w -h
+===== SLURM / MODULES (may be absent) =====
+./scripts/00_check_env.sh: line 39: sinfo: command not found
+===== NETWORK (GitHub) =====
+1276c8d8f3b82050071d0a7a4b8a352a05d1faab	HEAD
+1276c8d8f3b82050071d0a7a4b8a352a05d1faab	refs/heads/master

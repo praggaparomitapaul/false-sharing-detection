@@ -1,0 +1,71 @@
+==============================================================================
+PART B -- 540 kernel builds; detector = random_forest
+(truth listed first; 'agreement' = fraction of programs where both say the same)
+
+-O level: O0   (180 programs)
+  detector  vs designed label   : TP= 60 FP=  0 FN=  0 TN=120  agreement=1.000
+  pass-cons vs designed label   : TP= 60 FP=  0 FN=  0 TN=120  agreement=1.000
+  pass-strict vs designed label : TP= 60 FP=  0 FN=  0 TN=120  agreement=1.000
+  pass-cons vs detector         : TP= 60 FP=  0 FN=  0 TN=120  agreement=1.000
+  pass-strict vs detector       : TP= 60 FP=  0 FN=  0 TN=120  agreement=1.000
+
+-O level: O2   (180 programs)
+  detector  vs designed label   : TP= 16 FP=  4 FN= 44 TN=116  agreement=0.733
+  pass-cons vs designed label   : TP= 60 FP=  0 FN=  0 TN=120  agreement=1.000
+  pass-strict vs designed label : TP= 33 FP=  0 FN= 27 TN=120  agreement=0.850
+  pass-cons vs detector         : TP= 16 FP= 44 FN=  4 TN=116  agreement=0.733
+  pass-strict vs detector       : TP=  9 FP= 24 FN= 11 TN=136  agreement=0.806
+
+-O level: O3   (180 programs)
+  detector  vs designed label   : TP= 15 FP=  4 FN= 45 TN=116  agreement=0.728
+  pass-cons vs designed label   : TP= 60 FP=  0 FN=  0 TN=120  agreement=1.000
+  pass-strict vs designed label : TP= 33 FP=  0 FN= 27 TN=120  agreement=0.850
+  pass-cons vs detector         : TP= 15 FP= 45 FN=  4 TN=116  agreement=0.728
+  pass-strict vs detector       : TP=  9 FP= 24 FN= 10 TN=137  agreement=0.811
+
+Disagreements pass(conservative) vs detector: 97  (results/partB_disagreements.csv)
+opt  reason_guess                                                          
+O2   detector false positive (pass and design both say no FS)                   4
+     optimizer removed the sharing (FS at -O0, not at -2); pass still warns    44
+O3   detector false positive (pass and design both say no FS)                   4
+     optimizer removed the sharing (FS at -O0, not at -3); pass still warns    45
+
+==============================================================================
+PHOENIX -- detector vs pass, per program
+                  program      expected decision_tree random_forest  n_high_O0  n_high_O2  n_high_O3  n_warn_O0  n_warn_O2  n_warn_O3
+                histogram none_reported        bad_ma        bad_ma          0          0          0          0          0          0
+        histogram-pthread none_reported        bad_ma        bad_ma          3          3          3          3          3          3
+            histogram-seq no_fs_1thread          good          good          0          0          0          0          0          0
+                   kmeans none_reported          good          good          0          0          0          0          0          0
+           kmeans-pthread none_reported          good          good          0          0          0          1          1          1
+               kmeans-seq no_fs_1thread          good          good          0          0          0          0          0          0
+        linear_regression   fs_reported          good          good          0          0          0          0          0          0
+linear_regression-pthread   fs_reported          good          good          0          0          0          0          0          0
+    linear_regression-seq no_fs_1thread          good          good          0          0          0          0          0          0
+          matrix_multiply none_reported        bad_ma        bad_ma          0          0          0          0          0          0
+  matrix_multiply-pthread none_reported        bad_ma        bad_ma          0          0          0          0          0          0
+      matrix_multiply-seq no_fs_1thread          good          good          0          0          0          0          0          0
+                      pca none_reported        bad_ma        bad_ma          0          0          0          0          0          0
+              pca-pthread none_reported          good          good          0          0          0          1          1          1
+                  pca-seq no_fs_1thread          good          good          0          0          0          0          0          0
+             string_match none_reported          good          good          0          0          0          0          0          0
+     string_match-pthread none_reported          good          good          0          0          0          0          0          0
+         string_match-seq no_fs_1thread          good          good          0          0          0          0          0          0
+               word_count none_reported        bad_fs        bad_fs          0          0          0          0          0          0
+       word_count-pthread none_reported        bad_ma        bad_ma          0          0          0          7          7          7
+           word_count-seq no_fs_1thread        bad_ma        bad_ma          0          0          0          0          0          0
+
+Warnings in the Phoenix runtime library (shared by all MapReduce versions):
+                n_high_O0  n_high_O2  n_high_O3  n_warn_O0  n_warn_O2  n_warn_O3
+program                                                                         
+lib:iterator            0          0          0          0          0          0
+lib:locality            0          0          0          0          0          0
+lib:map_reduce          0          0          0          0          0          0
+lib:mcs                 0          0          0          0          0          0
+lib:memory              0          0          0          0          0          0
+lib:processor           0          0          0          0          0          0
+lib:pt_mutex            0          0          0          0          0          0
+lib:scheduler           0          0          0          0          0          0
+lib:synch               0          0          0          0          0          0
+lib:taskQ               0          0          0          0          0          0
+lib:tpool               0          0          0          0          0          0

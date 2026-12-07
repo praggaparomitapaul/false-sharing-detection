@@ -1,0 +1,9 @@
+app,args,expected
+histogram,{IN}/image.bmp,none_reported
+linear_regression,{IN}/lr_points.bin,fs_reported
+word_count,{IN}/words.txt,none_reported
+string_match,{IN}/words.txt,none_reported
+reverse_index,{IN}/html,none_reported
+kmeans,-d 3 -c 100 -p 500000 -s 1000,none_reported
+pca,-r 2000 -c 2000 -s 1000,none_reported
+matrix_multiply,1000 1,none_reported

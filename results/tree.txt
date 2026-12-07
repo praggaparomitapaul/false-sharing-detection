@@ -1,0 +1,142 @@
+|--- l2_request_g1.rd_blk_x <= 0.002497
+|   |--- ls_dmnd_fills_from_sys.int_cache <= 0.000570
+|   |   |--- cycles <= 1.496796
+|   |   |   |--- cycles <= 0.745213
+|   |   |   |   |--- cycles <= 0.209596
+|   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache <= 0.000040
+|   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.000140
+|   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.000140
+|   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache >  0.000040
+|   |   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000046
+|   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |   |--- ls_mab_alloc.stores >  0.000046
+|   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |--- cycles >  0.209596
+|   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.002056
+|   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.000136
+|   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.000136
+|   |   |   |   |   |   |   |--- cycles <= 0.291108
+|   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.000160
+|   |   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.000158
+|   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.000158
+|   |   |   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.000160
+|   |   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.000230
+|   |   |   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000046
+|   |   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores >  0.000046
+|   |   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.000230
+|   |   |   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000131
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores >  0.000131
+|   |   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |--- cycles >  0.291108
+|   |   |   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache <= 0.000519
+|   |   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.001078
+|   |   |   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000061
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores >  0.000061
+|   |   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.001078
+|   |   |   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.001129
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.001129
+|   |   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache >  0.000519
+|   |   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.002056
+|   |   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000278
+|   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.002078
+|   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.002078
+|   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000241
+|   |   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.002237
+|   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.002237
+|   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores >  0.000241
+|   |   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |   |--- ls_mab_alloc.stores >  0.000278
+|   |   |   |   |   |   |   |--- class: good
+|   |   |   |--- cycles >  0.745213
+|   |   |   |   |--- class: good
+|   |   |--- cycles >  1.496796
+|   |   |   |--- ls_mab_alloc.stores <= 0.000056
+|   |   |   |   |--- cycles <= 1.949567
+|   |   |   |   |   |--- class: good
+|   |   |   |   |--- cycles >  1.949567
+|   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000040
+|   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |--- ls_mab_alloc.stores >  0.000040
+|   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache <= 0.000066
+|   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.000141
+|   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.000141
+|   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache >  0.000066
+|   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.000164
+|   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.000164
+|   |   |   |   |   |   |   |   |--- cycles <= 1.998581
+|   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |--- cycles >  1.998581
+|   |   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |--- ls_mab_alloc.stores >  0.000056
+|   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.000255
+|   |   |   |   |   |--- class: good
+|   |   |   |   |--- l2_request_g1.rd_blk_x >  0.000255
+|   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000141
+|   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache <= 0.000111
+|   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache >  0.000111
+|   |   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache <= 0.000191
+|   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache >  0.000191
+|   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000138
+|   |   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000135
+|   |   |   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores >  0.000135
+|   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |--- ls_mab_alloc.stores >  0.000138
+|   |   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |--- ls_mab_alloc.stores >  0.000141
+|   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache <= 0.000374
+|   |   |   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000234
+|   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x <= 0.002012
+|   |   |   |   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache <= 0.000346
+|   |   |   |   |   |   |   |   |   |   |--- cycles <= 1.511571
+|   |   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |   |   |--- cycles >  1.511571
+|   |   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache >  0.000346
+|   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |   |--- l2_request_g1.rd_blk_x >  0.002012
+|   |   |   |   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache <= 0.000329
+|   |   |   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache >  0.000329
+|   |   |   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |   |--- ls_mab_alloc.stores >  0.000234
+|   |   |   |   |   |   |   |   |--- class: good
+|   |   |   |   |   |   |--- ls_dmnd_fills_from_sys.int_cache >  0.000374
+|   |   |   |   |   |   |   |--- ls_mab_alloc.stores <= 0.000224
+|   |   |   |   |   |   |   |   |--- class: bad_ma
+|   |   |   |   |   |   |   |--- ls_mab_alloc.stores >  0.000224
+|   |   |   |   |   |   |   |   |--- class: good
+|   |--- ls_dmnd_fills_from_sys.int_cache >  0.000570
+|   |   |--- ls_mab_alloc.stores <= 0.000207
+|   |   |   |--- l2_request_g1.rd_blk_x <= 0.001293
+|   |   |   |   |--- class: bad_ma
+|   |   |   |--- l2_request_g1.rd_blk_x >  0.001293
+|   |   |   |   |--- class: bad_fs
+|   |   |--- ls_mab_alloc.stores >  0.000207
+|   |   |   |--- l2_request_g1.rd_blk_x <= 0.001953
+|   |   |   |   |--- class: bad_ma
+|   |   |   |--- l2_request_g1.rd_blk_x >  0.001953
+|   |   |   |   |--- class: good
+|--- l2_request_g1.rd_blk_x >  0.002497
+|   |--- class: bad_fs

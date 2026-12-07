@@ -1,0 +1,9 @@
+# usable false-sharing-related events (priority order)
+ls_any_fills_from_sys.ext_cache_local
+ls_any_fills_from_sys.ext_cache_remote
+ls_any_fills_from_sys.int_cache
+ls_dmnd_fills_from_sys.ext_cache_local
+ls_dmnd_fills_from_sys.ext_cache_remote
+ls_dmnd_fills_from_sys.int_cache
+ls_dmnd_fills_from_sys.lcl_l2
+ls_st_commit_cancel2.st_commit_cancel_wcb_full

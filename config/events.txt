@@ -1,0 +1,6 @@
+# final event set for AMD EPYC 7V13 (Zen 3); 5 events = all free counters (NMI watchdog uses the 6th)
+instructions
+cycles
+l2_request_g1.rd_blk_x
+ls_dmnd_fills_from_sys.int_cache
+ls_mab_alloc.stores

@@ -1,0 +1,85 @@
+Dataset: 5400 runs, 60 programs, class counts: {'bad_ma': np.int64(1800), 'good': np.int64(1800), 'bad_fs': np.int64(1800)}
+Features (event / instructions): r_cycles, r_l2_request_g1.rd_blk_x, r_ls_dmnd_fills_from_sys.int_cache, r_ls_mab_alloc.stores
+
+=== decision_tree | stratified10 ===  accuracy = 0.9733
+FS-vs-not: TP=1799 FP=1 FN=1 TN=3599  (false-positive rate 0.0003)
+              precision    recall  f1-score   support
+
+        good     0.9621    0.9589    0.9605      1800
+      bad_fs     0.9994    0.9994    0.9994      1800
+      bad_ma     0.9585    0.9617    0.9601      1800
+
+    accuracy                         0.9733      5400
+   macro avg     0.9733    0.9733    0.9733      5400
+weighted avg     0.9733    0.9733    0.9733      5400
+
+confusion matrix (rows=true, cols=pred) ['good', 'bad_fs', 'bad_ma']
+[[1726    0   74]
+ [   0 1799    1]
+ [  68    1 1731]]
+
+=== decision_tree | grouped10 ===  accuracy = 0.9678
+FS-vs-not: TP=1788 FP=16 FN=12 TN=3584  (false-positive rate 0.0044)
+              precision    recall  f1-score   support
+
+        good     0.9413    0.9794    0.9600      1800
+      bad_fs     0.9911    0.9933    0.9922      1800
+      bad_ma     0.9721    0.9306    0.9509      1800
+
+    accuracy                         0.9678      5400
+   macro avg     0.9682    0.9678    0.9677      5400
+weighted avg     0.9682    0.9678    0.9677      5400
+
+confusion matrix (rows=true, cols=pred) ['good', 'bad_fs', 'bad_ma']
+[[1763    1   36]
+ [   0 1788   12]
+ [ 110   15 1675]]
+
+=== random_forest | stratified10 ===  accuracy = 0.9750
+FS-vs-not: TP=1800 FP=0 FN=0 TN=3600  (false-positive rate 0.0000)
+              precision    recall  f1-score   support
+
+        good     0.9483    0.9783    0.9631      1800
+      bad_fs     1.0000    1.0000    1.0000      1800
+      bad_ma     0.9776    0.9467    0.9619      1800
+
+    accuracy                         0.9750      5400
+   macro avg     0.9753    0.9750    0.9750      5400
+weighted avg     0.9753    0.9750    0.9750      5400
+
+confusion matrix (rows=true, cols=pred) ['good', 'bad_fs', 'bad_ma']
+[[1761    0   39]
+ [   0 1800    0]
+ [  96    0 1704]]
+
+=== random_forest | grouped10 ===  accuracy = 0.9741
+FS-vs-not: TP=1790 FP=1 FN=10 TN=3599  (false-positive rate 0.0003)
+              precision    recall  f1-score   support
+
+        good     0.9377    0.9944    0.9652      1800
+      bad_fs     0.9994    0.9944    0.9969      1800
+      bad_ma     0.9882    0.9333    0.9600      1800
+
+    accuracy                         0.9741      5400
+   macro avg     0.9751    0.9741    0.9741      5400
+weighted avg     0.9751    0.9741    0.9741      5400
+
+confusion matrix (rows=true, cols=pred) ['good', 'bad_fs', 'bad_ma']
+[[1790    0   10]
+ [   0 1790   10]
+ [ 119    1 1680]]
+
+Decision tree: depth 14, 58 leaves. Features actually used: ['cycles', 'l2_request_g1.rd_blk_x', 'ls_dmnd_fills_from_sys.int_cache', 'ls_mab_alloc.stores']
+
+Feature importance:
+                         feature  decision_tree  random_forest
+          l2_request_g1.rd_blk_x       0.598864       0.346584
+ls_dmnd_fills_from_sys.int_cache       0.355662       0.330996
+                          cycles       0.023320       0.167226
+             ls_mab_alloc.stores       0.022155       0.155194
+
+SUMMARY  model | cv | accuracy | TP FP FN TN
+  decision_tree  stratified10  0.9733   1799 1 1 3599
+  decision_tree  grouped10     0.9678   1788 16 12 3584
+  random_forest  stratified10  0.9750   1800 0 0 3600
+  random_forest  grouped10     0.9741   1790 1 10 3599

@@ -1,0 +1,541 @@
+name,opt,runs,decision_tree,decision_tree_votes,decision_tree_mean_p_fs,random_forest,random_forest_votes,random_forest_mean_p_fs,variant
+abs_sum__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+abs_sum__f32__bad_fs__O2,O2,3,good,good:3,0.0,good,good:3,0.0,bad_fs
+abs_sum__f32__bad_fs__O3,O3,3,good,good:3,0.0,good,good:3,0.0,bad_fs
+abs_sum__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+abs_sum__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+abs_sum__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+abs_sum__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+abs_sum__f64__bad_fs__O2,O2,3,good,good:3,0.0,good,good:3,0.001,bad_fs
+abs_sum__f64__bad_fs__O3,O3,3,good,good:2 bad_ma:1,0.0,good,good:3,0.006,bad_fs
+abs_sum__f64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+abs_sum__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+abs_sum__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+abs_sum__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+abs_sum__u32__bad_fs__O2,O2,3,bad_ma,bad_ma:2 good:1,0.0,bad_ma,bad_ma:3,0.117,bad_fs
+abs_sum__u32__bad_fs__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.105,bad_fs
+abs_sum__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+abs_sum__u32__good__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.097,good
+abs_sum__u32__good__O3,O3,3,bad_ma,bad_ma:2 good:1,0.0,bad_ma,bad_ma:2 good:1,0.065,good
+abs_sum__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+abs_sum__u64__bad_fs__O2,O2,3,good,good:2 bad_fs:1,0.333,good,good:2 bad_fs:1,0.325,bad_fs
+abs_sum__u64__bad_fs__O3,O3,3,good,good:3,0.0,good,good:3,0.235,bad_fs
+abs_sum__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+abs_sum__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.001,bad_ma
+abs_sum__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+abs_sum__u64__good__O2,O2,3,good,good:3,0.0,bad_ma,bad_ma:2 good:1,0.08,good
+abs_sum__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.001,good
+count_eq__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+count_eq__f32__bad_fs__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:2 good:1,0.049,bad_fs
+count_eq__f32__bad_fs__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.067,bad_fs
+count_eq__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+count_eq__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:2 good:1,0.18,bad_fs
+count_eq__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:2 bad_ma:1,0.667,good,good:2 bad_ma:1,0.151,bad_fs
+count_eq__f64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.001,bad_ma
+count_eq__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+count_eq__u32__bad_fs__O2,O2,3,bad_ma,bad_ma:2 good:1,0.0,good,good:3,0.004,bad_fs
+count_eq__u32__bad_fs__O3,O3,3,good,good:2 bad_ma:1,0.0,good,good:3,0.002,bad_fs
+count_eq__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+count_eq__u64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.111,bad_fs
+count_eq__u64__bad_fs__O3,O3,3,bad_fs,bad_fs:2 good:1,0.667,bad_ma,bad_ma:2 good:1,0.075,bad_fs
+count_eq__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_eq__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+count_eq__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+count_pos__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+count_pos__f32__bad_fs__O2,O2,3,bad_fs,bad_fs:2 bad_ma:1,0.667,bad_ma,bad_ma:3,0.079,bad_fs
+count_pos__f32__bad_fs__O3,O3,3,bad_ma,bad_ma:2 bad_fs:1,0.333,bad_ma,bad_ma:2 good:1,0.07,bad_fs
+count_pos__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+count_pos__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+count_pos__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+count_pos__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+count_pos__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:2 good:1,0.203,bad_fs
+count_pos__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:2 good:1,0.216,bad_fs
+count_pos__f64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+count_pos__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+count_pos__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+count_pos__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+count_pos__u32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.092,bad_fs
+count_pos__u32__bad_fs__O3,O3,3,bad_fs,bad_fs:2 good:1,0.667,bad_ma,bad_ma:2 good:1,0.073,bad_fs
+count_pos__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+count_pos__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+count_pos__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.001,good
+count_pos__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+count_pos__u64__bad_fs__O2,O2,3,good,good:2 bad_fs:1,0.333,good,good:3,0.255,bad_fs
+count_pos__u64__bad_fs__O3,O3,3,good,good:3,0.0,good,good:3,0.175,bad_fs
+count_pos__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+count_pos__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+count_pos__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.002,good
+count_pos__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+counter__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+counter__f32__bad_fs__O2,O2,3,good,good:2 bad_ma:1,0.0,good,good:2 bad_ma:1,0.139,bad_fs
+counter__f32__bad_fs__O3,O3,3,good,good:3,0.0,bad_ma,bad_ma:2 good:1,0.111,bad_fs
+counter__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+counter__f32__bad_ma__O2,O2,3,good,good:3,0.0,good,good:3,0.187,bad_ma
+counter__f32__bad_ma__O3,O3,3,good,good:3,0.0,good,good:2 bad_ma:1,0.056,bad_ma
+counter__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+counter__f32__good__O2,O2,3,good,good:3,0.0,bad_ma,bad_ma:2 good:1,0.213,good
+counter__f32__good__O3,O3,3,good,good:3,0.0,good,good:2 bad_ma:1,0.055,good
+counter__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+counter__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.718,bad_fs
+counter__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.739,bad_fs
+counter__f64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+counter__f64__bad_ma__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.724,bad_ma
+counter__f64__bad_ma__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.714,bad_ma
+counter__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+counter__f64__good__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.727,good
+counter__f64__good__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.705,good
+counter__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+counter__u32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.702,bad_fs
+counter__u32__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.702,bad_fs
+counter__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+counter__u32__bad_ma__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.703,bad_ma
+counter__u32__bad_ma__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.704,bad_ma
+counter__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+counter__u32__good__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.703,good
+counter__u32__good__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.703,good
+counter__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+counter__u64__bad_fs__O2,O2,3,bad_ma,bad_ma:1 good:1 bad_fs:1,0.333,good,good:2 bad_fs:1,0.32,bad_fs
+counter__u64__bad_fs__O3,O3,3,good,good:2 bad_fs:1,0.333,good,good:2 bad_fs:1,0.323,bad_fs
+counter__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+counter__u64__bad_ma__O2,O2,3,good,good:3,0.0,good,good:3,0.0,bad_ma
+counter__u64__bad_ma__O3,O3,3,good,good:2 bad_ma:1,0.0,good,good:3,0.066,bad_ma
+counter__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+counter__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+counter__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.001,good
+dot__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+dot__f32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.099,bad_fs
+dot__f32__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.097,bad_fs
+dot__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+dot__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+dot__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+dot__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+dot__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+dot__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+dot__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+dot__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:2 good:1,0.667,bad_fs,bad_fs:2 good:1,0.433,bad_fs
+dot__f64__bad_fs__O3,O3,3,good,good:2 bad_fs:1,0.333,good,good:2 bad_fs:1,0.31,bad_fs
+dot__f64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+dot__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+dot__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.002,bad_ma
+dot__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+dot__f64__good__O2,O2,3,good,good:2 bad_ma:1,0.0,good,good:2 bad_ma:1,0.017,good
+dot__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.004,good
+dot__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+dot__u32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.096,bad_fs
+dot__u32__bad_fs__O3,O3,3,bad_fs,bad_fs:2 bad_ma:1,0.667,bad_ma,bad_ma:2 good:1,0.07,bad_fs
+dot__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+dot__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+dot__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+dot__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+dot__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+dot__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+dot__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+dot__u64__bad_fs__O2,O2,3,bad_fs,bad_fs:2 good:1,0.667,bad_fs,bad_fs:2 good:1,0.398,bad_fs
+dot__u64__bad_fs__O3,O3,3,good,good:3,0.0,good,good:3,0.209,bad_fs
+dot__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+dot__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.003,bad_ma
+dot__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+dot__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+dot__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+dot__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+hist4__f32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+hist4__f32__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+hist4__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.975,bad_fs
+hist4__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+hist4__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+hist4__f64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.954,bad_fs
+hist4__u32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+hist4__u32__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+hist4__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.824,bad_fs
+hist4__u64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.966,bad_fs
+hist4__u64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.964,bad_fs
+hist4__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+hist4__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+hist4__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+l1diff__f32__bad_fs__O2,O2,3,good,good:3,0.0,good,good:3,0.0,bad_fs
+l1diff__f32__bad_fs__O3,O3,3,good,good:3,0.0,good,good:3,0.0,bad_fs
+l1diff__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+l1diff__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+l1diff__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+l1diff__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+l1diff__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:2 bad_ma:1,0.667,bad_ma,bad_ma:3,0.105,bad_fs
+l1diff__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:2 bad_ma:1,0.667,bad_ma,bad_ma:3,0.109,bad_fs
+l1diff__f64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+l1diff__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.056,bad_ma
+l1diff__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.056,bad_ma
+l1diff__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+l1diff__u32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.094,bad_fs
+l1diff__u32__bad_fs__O3,O3,3,good,good:2 bad_fs:1,0.333,good,good:2 bad_ma:1,0.03,bad_fs
+l1diff__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+l1diff__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.003,bad_ma
+l1diff__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+l1diff__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+l1diff__u64__bad_fs__O2,O2,3,good,good:3,0.0,good,good:3,0.214,bad_fs
+l1diff__u64__bad_fs__O3,O3,3,good,good:3,0.0,good,good:3,0.184,bad_fs
+l1diff__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+l1diff__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+l1diff__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+l1diff__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+l1diff__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.963,bad_fs
+linreg__f32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.742,bad_fs
+linreg__f32__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.754,bad_fs
+linreg__f32__bad_ma__O0,O0,3,good,good:3,0.0,good,good:3,0.0,bad_ma
+linreg__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+linreg__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+linreg__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.997,bad_fs
+linreg__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+linreg__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+linreg__f64__bad_ma__O0,O0,3,good,good:3,0.0,good,good:3,0.0,bad_ma
+linreg__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.047,bad_ma
+linreg__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.047,bad_ma
+linreg__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+linreg__u32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.518,bad_fs
+linreg__u32__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.518,bad_fs
+linreg__u32__bad_ma__O0,O0,3,good,good:3,0.0,good,good:3,0.0,bad_ma
+linreg__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+linreg__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+linreg__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.999,bad_fs
+linreg__u64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+linreg__u64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+linreg__u64__bad_ma__O0,O0,3,good,good:3,0.0,good,good:2 bad_ma:1,0.0,bad_ma
+linreg__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.014,bad_ma
+linreg__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.013,bad_ma
+linreg__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+linreg__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+max__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+max__f32__bad_fs__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.1,bad_fs
+max__f32__bad_fs__O3,O3,3,bad_ma,bad_ma:2 bad_fs:1,0.333,bad_ma,bad_ma:3,0.106,bad_fs
+max__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+max__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+max__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+max__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+max__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+max__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.002,good
+max__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+max__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,good,good:3,0.388,bad_fs
+max__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,good,good:3,0.398,bad_fs
+max__f64__bad_ma__O0,O0,3,good,good:2 bad_ma:1,0.0,good,good:2 bad_ma:1,0.0,bad_ma
+max__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.001,bad_ma
+max__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+max__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+max__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.076,good
+max__f64__good__O3,O3,3,good,good:2 bad_ma:1,0.0,good,good:3,0.001,good
+max__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+max__u32__bad_fs__O2,O2,3,good,good:2 bad_ma:1,0.0,good,good:2 bad_ma:1,0.008,bad_fs
+max__u32__bad_fs__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:2 good:1,0.011,bad_fs
+max__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+max__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+max__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+max__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+max__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+max__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+max__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+max__u64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:2 good:1,0.177,bad_fs
+max__u64__bad_fs__O3,O3,3,bad_fs,bad_fs:2 bad_ma:1,0.667,bad_ma,bad_ma:3,0.092,bad_fs
+max__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+max__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+max__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+max__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+max__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+max__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.953,bad_fs
+meanvar__f32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:2 bad_fs:1,0.373,bad_fs
+meanvar__f32__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.357,bad_fs
+meanvar__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+meanvar__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.948,bad_fs
+meanvar__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.948,bad_fs
+meanvar__f64__bad_ma__O0,O0,3,good,good:3,0.0,good,good:3,0.0,bad_ma
+meanvar__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.974,bad_fs
+meanvar__u32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.438,bad_fs
+meanvar__u32__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.437,bad_fs
+meanvar__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+meanvar__u64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.721,bad_fs
+meanvar__u64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.727,bad_fs
+meanvar__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+meanvar__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+meanvar__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+min__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+min__f32__bad_fs__O2,O2,3,bad_ma,bad_ma:2 bad_fs:1,0.333,bad_ma,bad_ma:3,0.107,bad_fs
+min__f32__bad_fs__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.101,bad_fs
+min__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+min__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+min__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+min__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+min__f32__good__O2,O2,3,good,good:2 bad_ma:1,0.0,good,good:3,0.005,good
+min__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.002,good
+min__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+min__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,good,good:3,0.388,bad_fs
+min__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:2 good:1,0.667,bad_fs,bad_fs:2 good:1,0.354,bad_fs
+min__f64__bad_ma__O0,O0,3,good,good:3,0.0,good,good:3,0.0,bad_ma
+min__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+min__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:2 good:1,0.0,bad_ma,bad_ma:3,0.011,bad_ma
+min__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+min__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.002,good
+min__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.001,good
+min__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+min__u32__bad_fs__O2,O2,3,good,good:3,0.0,good,good:3,0.001,bad_fs
+min__u32__bad_fs__O3,O3,3,good,good:3,0.0,good,good:3,0.001,bad_fs
+min__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+min__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+min__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+min__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+min__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+min__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+min__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+min__u64__bad_fs__O2,O2,3,good,good:1 bad_fs:1 bad_ma:1,0.333,good,good:2 bad_ma:1,0.068,bad_fs
+min__u64__bad_fs__O3,O3,3,good,good:2 bad_fs:1,0.333,good,good:2 bad_ma:1,0.219,bad_fs
+min__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+min__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+min__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.001,bad_ma
+min__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+min__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+min__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.001,good
+minmax__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+minmax__f32__bad_fs__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.07,bad_fs
+minmax__f32__bad_fs__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.07,bad_fs
+minmax__f32__bad_ma__O0,O0,3,good,good:3,0.0,good,good:3,0.0,bad_ma
+minmax__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+minmax__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+minmax__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+minmax__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,good,good:3,0.279,bad_fs
+minmax__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,good,good:2 bad_ma:1,0.271,bad_fs
+minmax__f64__bad_ma__O0,O0,3,good,good:3,0.0,good,good:3,0.0,bad_ma
+minmax__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+minmax__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+minmax__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+minmax__u32__bad_fs__O2,O2,3,good,good:2 bad_ma:1,0.0,good,good:3,0.001,bad_fs
+minmax__u32__bad_fs__O3,O3,3,good,good:2 bad_ma:1,0.0,good,good:3,0.001,bad_fs
+minmax__u32__bad_ma__O0,O0,3,good,good:3,0.0,good,good:3,0.0,bad_ma
+minmax__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+minmax__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+minmax__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+minmax__u64__bad_fs__O2,O2,3,bad_fs,bad_fs:2 bad_ma:1,0.667,bad_ma,bad_ma:2 good:1,0.064,bad_fs
+minmax__u64__bad_fs__O3,O3,3,bad_fs,bad_fs:2 bad_ma:1,0.667,bad_ma,bad_ma:2 good:1,0.069,bad_fs
+minmax__u64__bad_ma__O0,O0,3,good,good:3,0.0,good,good:3,0.0,bad_ma
+minmax__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+minmax__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+minmax__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+minmax__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+poly__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+poly__f32__bad_fs__O2,O2,3,bad_ma,bad_ma:2 good:1,0.0,good,good:2 bad_ma:1,0.008,bad_fs
+poly__f32__bad_fs__O3,O3,3,good,good:2 bad_ma:1,0.0,good,good:3,0.001,bad_fs
+poly__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+poly__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+poly__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+poly__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+poly__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:1 bad_ma:1 good:1,0.333,good,good:2 bad_ma:1,0.063,bad_fs
+poly__f64__bad_fs__O3,O3,3,good,good:2 bad_ma:1,0.0,good,good:3,0.02,bad_fs
+poly__f64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+poly__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+poly__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+poly__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+poly__u32__bad_fs__O2,O2,3,good,good:3,0.0,good,good:3,0.001,bad_fs
+poly__u32__bad_fs__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:2 good:1,0.015,bad_fs
+poly__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+poly__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+poly__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+poly__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+poly__u64__bad_fs__O2,O2,3,good,good:2 bad_ma:1,0.0,good,good:3,0.004,bad_fs
+poly__u64__bad_fs__O3,O3,3,good,good:2 bad_fs:1,0.333,good,good:2 bad_ma:1,0.027,bad_fs
+poly__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+poly__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+poly__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+poly__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+sum__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+sum__f32__bad_fs__O2,O2,3,good,good:2 bad_ma:1,0.0,good,good:2 bad_ma:1,0.19,bad_fs
+sum__f32__bad_fs__O3,O3,3,good,good:3,0.0,good,good:2 bad_ma:1,0.199,bad_fs
+sum__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sum__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sum__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sum__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+sum__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.011,good
+sum__f32__good__O3,O3,3,bad_ma,bad_ma:2 good:1,0.0,bad_ma,bad_ma:2 good:1,0.058,good
+sum__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+sum__f64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.809,bad_fs
+sum__f64__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,0.799,bad_fs
+sum__f64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sum__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.001,bad_ma
+sum__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.001,bad_ma
+sum__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+sum__f64__good__O2,O2,3,good,good:2 bad_fs:1,0.333,good,good:3,0.108,good
+sum__f64__good__O3,O3,3,bad_fs,bad_fs:2 good:1,0.667,good,good:2 bad_fs:1,0.308,good
+sum__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+sum__u32__bad_fs__O2,O2,3,bad_ma,bad_ma:2 good:1,0.0,bad_ma,bad_ma:3,0.117,bad_fs
+sum__u32__bad_fs__O3,O3,3,bad_ma,bad_ma:2 good:1,0.0,bad_ma,bad_ma:3,0.113,bad_fs
+sum__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sum__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sum__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sum__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+sum__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+sum__u32__good__O3,O3,3,bad_ma,bad_ma:2 good:1,0.0,bad_ma,bad_ma:2 good:1,0.06,good
+sum__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+sum__u64__bad_fs__O2,O2,3,good,good:3,0.0,good,good:3,0.231,bad_fs
+sum__u64__bad_fs__O3,O3,3,good,good:3,0.0,good,good:3,0.23,bad_fs
+sum__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sum__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sum__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sum__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+sum__u64__good__O2,O2,3,good,good:2 bad_ma:1,0.0,good,good:3,0.109,good
+sum__u64__good__O3,O3,3,bad_ma,bad_ma:2 good:1,0.0,good,good:3,0.078,good
+sumsq__f32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+sumsq__f32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.117,bad_fs
+sumsq__f32__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.112,bad_fs
+sumsq__f32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__f32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__f32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__f32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+sumsq__f32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+sumsq__f32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+sumsq__f64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+sumsq__f64__bad_fs__O2,O2,3,good,good:2 bad_fs:1,0.333,good,good:2 bad_fs:1,0.348,bad_fs
+sumsq__f64__bad_fs__O3,O3,3,good,good:3,0.0,good,good:3,0.261,bad_fs
+sumsq__f64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__f64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__f64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.003,bad_ma
+sumsq__f64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+sumsq__f64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.001,good
+sumsq__f64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good
+sumsq__u32__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+sumsq__u32__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.105,bad_fs
+sumsq__u32__bad_fs__O3,O3,3,bad_fs,bad_fs:3,1.0,bad_ma,bad_ma:3,0.102,bad_fs
+sumsq__u32__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__u32__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__u32__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__u32__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+sumsq__u32__good__O2,O2,3,good,good:3,0.0,good,good:3,0.001,good
+sumsq__u32__good__O3,O3,3,good,good:3,0.0,good,good:3,0.001,good
+sumsq__u64__bad_fs__O0,O0,3,bad_fs,bad_fs:3,1.0,bad_fs,bad_fs:3,1.0,bad_fs
+sumsq__u64__bad_fs__O2,O2,3,bad_fs,bad_fs:3,1.0,good,good:2 bad_ma:1,0.221,bad_fs
+sumsq__u64__bad_fs__O3,O3,3,bad_fs,bad_fs:2 bad_ma:1,0.667,good,good:3,0.213,bad_fs
+sumsq__u64__bad_ma__O0,O0,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__u64__bad_ma__O2,O2,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__u64__bad_ma__O3,O3,3,bad_ma,bad_ma:3,0.0,bad_ma,bad_ma:3,0.0,bad_ma
+sumsq__u64__good__O0,O0,3,good,good:3,0.0,good,good:3,0.0,good
+sumsq__u64__good__O2,O2,3,good,good:3,0.0,good,good:3,0.0,good
+sumsq__u64__good__O3,O3,3,good,good:3,0.0,good,good:3,0.0,good

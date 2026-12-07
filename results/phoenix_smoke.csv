@@ -1,0 +1,22 @@
+name,app,version,threads,repeat,rc,time_s,expected,args,instructions,cycles,l2_request_g1.rd_blk_x,ls_dmnd_fills_from_sys.int_cache,ls_mab_alloc.stores,pct_instructions,pct_cycles,pct_l2_request_g1.rd_blk_x,pct_ls_dmnd_fills_from_sys.int_cache,pct_ls_mab_alloc.stores
+histogram,histogram,mapreduce,8,0,0,0.0742,none_reported,/home/Students/epd38/fs_project/phoenix/inputs/image.bmp,362872105,308500773,597877,771430,569091,100.0,100.0,100.0,100.0,100.0
+histogram-pthread,histogram,pthread,auto,0,0,0.1242,none_reported,/home/Students/epd38/fs_project/phoenix/inputs/image.bmp,187333480,133744457,262131,95965,118847,100.0,100.0,100.0,100.0,100.0
+histogram-seq,histogram,seq,1,0,0,0.0462,no_fs_1thread,/home/Students/epd38/fs_project/phoenix/inputs/image.bmp,160046535,71584638,32016,21221,24201,100.0,100.0,100.0,100.0,100.0
+kmeans,kmeans,mapreduce,8,0,0,3.4989,none_reported,-d 3 -c 100 -p 500000 -s 1000,332101020161,94570934215,56249108,128319929,41890485,100.0,100.0,100.0,100.0,100.0
+kmeans-pthread,kmeans,pthread,auto,0,0,0.1756,none_reported,-d 3 -c 100 -p 500000 -s 1000,2245057731,6149833204,1311374,797857,535579,100.0,100.0,100.0,100.0,100.0
+kmeans-seq,kmeans,seq,1,0,0,22.7145,no_fs_1thread,-d 3 -c 100 -p 500000 -s 1000,347376172388,83895010782,831482,170083820,75653197,100.0,100.0,100.0,100.0,100.0
+linear_regression,linear_regression,mapreduce,8,0,0,0.0586,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,1589560902,482536772,343754,366523,365923,100.0,100.0,100.0,100.0,100.0
+linear_regression-pthread,linear_regression,pthread,auto,0,0,0.0589,fs_reported,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,1549396614,457497871,269052,142977,260717,100.0,100.0,100.0,100.0,100.0
+linear_regression-seq,linear_regression,seq,1,0,0,0.1273,no_fs_1thread,/home/Students/epd38/fs_project/phoenix/inputs/lr_points.bin,1480587106,367590375,89456,28609,120932,100.0,100.0,100.0,100.0,100.0
+matrix_multiply,matrix_multiply,mapreduce,8,0,0,0.1051,none_reported,1000 1,901697,1323742,5700,4886,3954,100.0,100.0,100.0,100.0,100.0
+matrix_multiply-pthread,matrix_multiply,pthread,auto,0,0,4.0913,none_reported,1000 1,20730341184,17867566282,2578540,40163494,159535852,100.0,100.0,100.0,100.0,100.0
+matrix_multiply-seq,matrix_multiply,seq,1,0,0,1.7343,no_fs_1thread,1000 1,23019769092,6216988173,895501,464338,620782,100.0,100.0,100.0,100.0,100.0
+pca,pca,mapreduce,8,0,0,0.8117,none_reported,-r 2000 -c 2000 -s 1000,24262677928,12520655795,24100619,39040676,22072937,100.0,100.0,100.0,100.0,100.0
+pca-pthread,pca,pthread,auto,0,0,0.5972,none_reported,-r 2000 -c 2000 -s 1000,22914332765,5737310868,3936958,4545427,3574604,100.0,100.0,100.0,100.0,100.0
+pca-seq,pca,seq,1,0,0,1.4172,no_fs_1thread,-r 2000 -c 2000 -s 1000,22861334602,4873928532,3208180,2738297,1752724,100.0,100.0,100.0,100.0,100.0
+string_match,string_match,mapreduce,8,0,0,0.2026,none_reported,/home/Students/epd38/fs_project/phoenix/inputs/words.txt,15834922077,3685430272,4709536,358653,308752,100.0,100.0,100.0,100.0,100.0
+string_match-pthread,string_match,pthread,auto,0,0,0.0643,none_reported,/home/Students/epd38/fs_project/phoenix/inputs/words.txt,14620069742,3617527067,1897924,176472,227924,100.0,100.0,100.0,100.0,100.0
+string_match-seq,string_match,seq,1,0,0,0.9963,no_fs_1thread,/home/Students/epd38/fs_project/phoenix/inputs/words.txt,15469515972,3540617700,58768,38524,62164,100.0,100.0,100.0,100.0,100.0
+word_count,word_count,mapreduce,8,0,0,0.6307,none_reported,/home/Students/epd38/fs_project/phoenix/inputs/words.txt,6689811205,12942516836,25341182,66013821,36678066,100.0,100.0,100.0,100.0,100.0
+word_count-pthread,word_count,pthread,auto,0,0,0.3011,none_reported,/home/Students/epd38/fs_project/phoenix/inputs/words.txt,30671158823,40872691730,224853493,126812508,1473439204,100.0,100.0,100.0,100.0,100.0
+word_count-seq,word_count,seq,1,0,0,3.4344,no_fs_1thread,/home/Students/epd38/fs_project/phoenix/inputs/words.txt,10592624960,12536794676,3601434,34409841,127582693,100.0,100.0,100.0,100.0,100.0

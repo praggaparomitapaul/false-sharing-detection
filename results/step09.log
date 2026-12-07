@@ -1,0 +1,583 @@
+nohup: ignoring input
+python3 kernels/gen_kernels.py kernels/src
+generated 180 kernels in kernels/src
+built 540 Part-B binaries in kernels/bin_partb
+540 binaries, 1620 total runs, 0 already done, 1620 to run
+events: instructions,cycles,l2_request_g1.rd_blk_x,ls_dmnd_fills_from_sys.int_cache,ls_mab_alloc.stores
+  50/1620 runs  elapsed 0.2 min  est. remaining 4.9 min
+  100/1620 runs  elapsed 0.3 min  est. remaining 4.5 min
+  150/1620 runs  elapsed 0.4 min  est. remaining 4.4 min
+  200/1620 runs  elapsed 0.6 min  est. remaining 4.5 min
+  250/1620 runs  elapsed 0.8 min  est. remaining 4.1 min
+  300/1620 runs  elapsed 0.9 min  est. remaining 4.0 min
+  350/1620 runs  elapsed 1.2 min  est. remaining 4.2 min
+  400/1620 runs  elapsed 1.3 min  est. remaining 4.0 min
+  450/1620 runs  elapsed 1.4 min  est. remaining 3.8 min
+  500/1620 runs  elapsed 1.6 min  est. remaining 3.6 min
+  550/1620 runs  elapsed 1.8 min  est. remaining 3.4 min
+  600/1620 runs  elapsed 1.9 min  est. remaining 3.2 min
+  650/1620 runs  elapsed 2.0 min  est. remaining 3.0 min
+  700/1620 runs  elapsed 2.2 min  est. remaining 2.8 min
+  750/1620 runs  elapsed 2.4 min  est. remaining 2.7 min
+  800/1620 runs  elapsed 2.5 min  est. remaining 2.6 min
+  850/1620 runs  elapsed 2.7 min  est. remaining 2.4 min
+  900/1620 runs  elapsed 2.8 min  est. remaining 2.3 min
+  950/1620 runs  elapsed 2.9 min  est. remaining 2.1 min
+  1000/1620 runs  elapsed 3.1 min  est. remaining 1.9 min
+  1050/1620 runs  elapsed 3.2 min  est. remaining 1.7 min
+  1100/1620 runs  elapsed 3.4 min  est. remaining 1.6 min
+  1150/1620 runs  elapsed 3.5 min  est. remaining 1.4 min
+  1200/1620 runs  elapsed 3.7 min  est. remaining 1.3 min
+  1250/1620 runs  elapsed 3.7 min  est. remaining 1.1 min
+  1300/1620 runs  elapsed 3.9 min  est. remaining 1.0 min
+  1350/1620 runs  elapsed 4.1 min  est. remaining 0.8 min
+  1400/1620 runs  elapsed 4.2 min  est. remaining 0.7 min
+  1450/1620 runs  elapsed 4.3 min  est. remaining 0.5 min
+  1500/1620 runs  elapsed 4.5 min  est. remaining 0.4 min
+  1550/1620 runs  elapsed 4.7 min  est. remaining 0.2 min
+  1600/1620 runs  elapsed 4.9 min  est. remaining 0.1 min
+  1620/1620 runs  elapsed 4.9 min  est. remaining 0.0 min
+wrote /home/Students/epd38/fs_project/results/partb_runs.csv
+                      name opt  runs decision_tree      decision_tree_votes  decision_tree_mean_p_fs random_forest random_forest_votes  random_forest_mean_p_fs variant
+  abs_sum__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+  abs_sum__f32__bad_fs__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000  bad_fs
+  abs_sum__f32__bad_fs__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000  bad_fs
+  abs_sum__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  abs_sum__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  abs_sum__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    abs_sum__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    abs_sum__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    abs_sum__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  abs_sum__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+  abs_sum__f64__bad_fs__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.001  bad_fs
+  abs_sum__f64__bad_fs__O3  O3     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.006  bad_fs
+  abs_sum__f64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  abs_sum__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  abs_sum__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    abs_sum__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    abs_sum__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    abs_sum__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  abs_sum__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+  abs_sum__u32__bad_fs__O2  O2     3        bad_ma          bad_ma:2 good:1                    0.000        bad_ma            bad_ma:3                    0.117  bad_fs
+  abs_sum__u32__bad_fs__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.105  bad_fs
+  abs_sum__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  abs_sum__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  abs_sum__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    abs_sum__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    abs_sum__u32__good__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.097    good
+    abs_sum__u32__good__O3  O3     3        bad_ma          bad_ma:2 good:1                    0.000        bad_ma     bad_ma:2 good:1                    0.065    good
+  abs_sum__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+  abs_sum__u64__bad_fs__O2  O2     3          good          good:2 bad_fs:1                    0.333          good     good:2 bad_fs:1                    0.325  bad_fs
+  abs_sum__u64__bad_fs__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.235  bad_fs
+  abs_sum__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  abs_sum__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  abs_sum__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.001  bad_ma
+    abs_sum__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    abs_sum__u64__good__O2  O2     3          good                   good:3                    0.000        bad_ma     bad_ma:2 good:1                    0.080    good
+    abs_sum__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.001    good
+ count_eq__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+ count_eq__f32__bad_fs__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma     bad_ma:2 good:1                    0.049  bad_fs
+ count_eq__f32__bad_fs__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.067  bad_fs
+ count_eq__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+ count_eq__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+ count_eq__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   count_eq__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   count_eq__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   count_eq__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+ count_eq__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+ count_eq__f64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma     bad_ma:2 good:1                    0.180  bad_fs
+ count_eq__f64__bad_fs__O3  O3     3        bad_fs        bad_fs:2 bad_ma:1                    0.667          good     good:2 bad_ma:1                    0.151  bad_fs
+ count_eq__f64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+ count_eq__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.001  bad_ma
+ count_eq__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   count_eq__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   count_eq__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   count_eq__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+ count_eq__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+ count_eq__u32__bad_fs__O2  O2     3        bad_ma          bad_ma:2 good:1                    0.000          good              good:3                    0.004  bad_fs
+ count_eq__u32__bad_fs__O3  O3     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.002  bad_fs
+ count_eq__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+ count_eq__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+ count_eq__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   count_eq__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   count_eq__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   count_eq__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+ count_eq__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+ count_eq__u64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.111  bad_fs
+ count_eq__u64__bad_fs__O3  O3     3        bad_fs          bad_fs:2 good:1                    0.667        bad_ma     bad_ma:2 good:1                    0.075  bad_fs
+ count_eq__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+ count_eq__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+ count_eq__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   count_eq__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   count_eq__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   count_eq__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+count_pos__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+count_pos__f32__bad_fs__O2  O2     3        bad_fs        bad_fs:2 bad_ma:1                    0.667        bad_ma            bad_ma:3                    0.079  bad_fs
+count_pos__f32__bad_fs__O3  O3     3        bad_ma        bad_ma:2 bad_fs:1                    0.333        bad_ma     bad_ma:2 good:1                    0.070  bad_fs
+count_pos__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+count_pos__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+count_pos__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  count_pos__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  count_pos__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  count_pos__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+count_pos__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+count_pos__f64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma     bad_ma:2 good:1                    0.203  bad_fs
+count_pos__f64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_ma     bad_ma:2 good:1                    0.216  bad_fs
+count_pos__f64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+count_pos__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+count_pos__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  count_pos__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  count_pos__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  count_pos__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+count_pos__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+count_pos__u32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.092  bad_fs
+count_pos__u32__bad_fs__O3  O3     3        bad_fs          bad_fs:2 good:1                    0.667        bad_ma     bad_ma:2 good:1                    0.073  bad_fs
+count_pos__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+count_pos__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+count_pos__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  count_pos__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  count_pos__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  count_pos__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.001    good
+count_pos__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+count_pos__u64__bad_fs__O2  O2     3          good          good:2 bad_fs:1                    0.333          good              good:3                    0.255  bad_fs
+count_pos__u64__bad_fs__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.175  bad_fs
+count_pos__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+count_pos__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+count_pos__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  count_pos__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  count_pos__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.002    good
+  count_pos__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  counter__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+  counter__f32__bad_fs__O2  O2     3          good          good:2 bad_ma:1                    0.000          good     good:2 bad_ma:1                    0.139  bad_fs
+  counter__f32__bad_fs__O3  O3     3          good                   good:3                    0.000        bad_ma     bad_ma:2 good:1                    0.111  bad_fs
+  counter__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  counter__f32__bad_ma__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.187  bad_ma
+  counter__f32__bad_ma__O3  O3     3          good                   good:3                    0.000          good     good:2 bad_ma:1                    0.056  bad_ma
+    counter__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    counter__f32__good__O2  O2     3          good                   good:3                    0.000        bad_ma     bad_ma:2 good:1                    0.213    good
+    counter__f32__good__O3  O3     3          good                   good:3                    0.000          good     good:2 bad_ma:1                    0.055    good
+  counter__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+  counter__f64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.718  bad_fs
+  counter__f64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.739  bad_fs
+  counter__f64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  counter__f64__bad_ma__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.724  bad_ma
+  counter__f64__bad_ma__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.714  bad_ma
+    counter__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    counter__f64__good__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.727    good
+    counter__f64__good__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.705    good
+  counter__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+  counter__u32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.702  bad_fs
+  counter__u32__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.702  bad_fs
+  counter__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  counter__u32__bad_ma__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.703  bad_ma
+  counter__u32__bad_ma__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.704  bad_ma
+    counter__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    counter__u32__good__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.703    good
+    counter__u32__good__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.703    good
+  counter__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+  counter__u64__bad_fs__O2  O2     3        bad_ma bad_ma:1 good:1 bad_fs:1                    0.333          good     good:2 bad_fs:1                    0.320  bad_fs
+  counter__u64__bad_fs__O3  O3     3          good          good:2 bad_fs:1                    0.333          good     good:2 bad_fs:1                    0.323  bad_fs
+  counter__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  counter__u64__bad_ma__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000  bad_ma
+  counter__u64__bad_ma__O3  O3     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.066  bad_ma
+    counter__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    counter__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    counter__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.001    good
+      dot__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      dot__f32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.099  bad_fs
+      dot__f32__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.097  bad_fs
+      dot__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      dot__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      dot__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        dot__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        dot__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        dot__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      dot__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      dot__f64__bad_fs__O2  O2     3        bad_fs          bad_fs:2 good:1                    0.667        bad_fs     bad_fs:2 good:1                    0.433  bad_fs
+      dot__f64__bad_fs__O3  O3     3          good          good:2 bad_fs:1                    0.333          good     good:2 bad_fs:1                    0.310  bad_fs
+      dot__f64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      dot__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      dot__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.002  bad_ma
+        dot__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        dot__f64__good__O2  O2     3          good          good:2 bad_ma:1                    0.000          good     good:2 bad_ma:1                    0.017    good
+        dot__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.004    good
+      dot__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      dot__u32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.096  bad_fs
+      dot__u32__bad_fs__O3  O3     3        bad_fs        bad_fs:2 bad_ma:1                    0.667        bad_ma     bad_ma:2 good:1                    0.070  bad_fs
+      dot__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      dot__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      dot__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        dot__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        dot__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        dot__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      dot__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      dot__u64__bad_fs__O2  O2     3        bad_fs          bad_fs:2 good:1                    0.667        bad_fs     bad_fs:2 good:1                    0.398  bad_fs
+      dot__u64__bad_fs__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.209  bad_fs
+      dot__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      dot__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.003  bad_ma
+      dot__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        dot__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        dot__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        dot__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    hist4__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    hist4__f32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    hist4__f32__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    hist4__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    hist4__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    hist4__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      hist4__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      hist4__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      hist4__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    hist4__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.975  bad_fs
+    hist4__f64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    hist4__f64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    hist4__f64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    hist4__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    hist4__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      hist4__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      hist4__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      hist4__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    hist4__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.954  bad_fs
+    hist4__u32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    hist4__u32__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    hist4__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    hist4__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    hist4__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      hist4__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      hist4__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      hist4__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    hist4__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.824  bad_fs
+    hist4__u64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.966  bad_fs
+    hist4__u64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.964  bad_fs
+    hist4__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    hist4__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    hist4__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      hist4__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      hist4__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      hist4__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   l1diff__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   l1diff__f32__bad_fs__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000  bad_fs
+   l1diff__f32__bad_fs__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000  bad_fs
+   l1diff__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   l1diff__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   l1diff__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     l1diff__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     l1diff__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     l1diff__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   l1diff__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   l1diff__f64__bad_fs__O2  O2     3        bad_fs        bad_fs:2 bad_ma:1                    0.667        bad_ma            bad_ma:3                    0.105  bad_fs
+   l1diff__f64__bad_fs__O3  O3     3        bad_fs        bad_fs:2 bad_ma:1                    0.667        bad_ma            bad_ma:3                    0.109  bad_fs
+   l1diff__f64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   l1diff__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.056  bad_ma
+   l1diff__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.056  bad_ma
+     l1diff__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     l1diff__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     l1diff__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   l1diff__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   l1diff__u32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.094  bad_fs
+   l1diff__u32__bad_fs__O3  O3     3          good          good:2 bad_fs:1                    0.333          good     good:2 bad_ma:1                    0.030  bad_fs
+   l1diff__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   l1diff__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.003  bad_ma
+   l1diff__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     l1diff__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     l1diff__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     l1diff__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   l1diff__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   l1diff__u64__bad_fs__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.214  bad_fs
+   l1diff__u64__bad_fs__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.184  bad_fs
+   l1diff__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   l1diff__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   l1diff__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     l1diff__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     l1diff__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     l1diff__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   linreg__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.963  bad_fs
+   linreg__f32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.742  bad_fs
+   linreg__f32__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.754  bad_fs
+   linreg__f32__bad_ma__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000  bad_ma
+   linreg__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   linreg__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     linreg__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     linreg__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     linreg__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   linreg__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.997  bad_fs
+   linreg__f64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   linreg__f64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   linreg__f64__bad_ma__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000  bad_ma
+   linreg__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.047  bad_ma
+   linreg__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.047  bad_ma
+     linreg__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     linreg__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     linreg__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   linreg__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   linreg__u32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.518  bad_fs
+   linreg__u32__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.518  bad_fs
+   linreg__u32__bad_ma__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000  bad_ma
+   linreg__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   linreg__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     linreg__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     linreg__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     linreg__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   linreg__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.999  bad_fs
+   linreg__u64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   linreg__u64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   linreg__u64__bad_ma__O0  O0     3          good                   good:3                    0.000          good     good:2 bad_ma:1                    0.000  bad_ma
+   linreg__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.014  bad_ma
+   linreg__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.013  bad_ma
+     linreg__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     linreg__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     linreg__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      max__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      max__f32__bad_fs__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.100  bad_fs
+      max__f32__bad_fs__O3  O3     3        bad_ma        bad_ma:2 bad_fs:1                    0.333        bad_ma            bad_ma:3                    0.106  bad_fs
+      max__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      max__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      max__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        max__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        max__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        max__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.002    good
+      max__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      max__f64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000          good              good:3                    0.388  bad_fs
+      max__f64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000          good              good:3                    0.398  bad_fs
+      max__f64__bad_ma__O0  O0     3          good          good:2 bad_ma:1                    0.000          good     good:2 bad_ma:1                    0.000  bad_ma
+      max__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.001  bad_ma
+      max__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        max__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        max__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.076    good
+        max__f64__good__O3  O3     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.001    good
+      max__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      max__u32__bad_fs__O2  O2     3          good          good:2 bad_ma:1                    0.000          good     good:2 bad_ma:1                    0.008  bad_fs
+      max__u32__bad_fs__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma     bad_ma:2 good:1                    0.011  bad_fs
+      max__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      max__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      max__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        max__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        max__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        max__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      max__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      max__u64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma     bad_ma:2 good:1                    0.177  bad_fs
+      max__u64__bad_fs__O3  O3     3        bad_fs        bad_fs:2 bad_ma:1                    0.667        bad_ma            bad_ma:3                    0.092  bad_fs
+      max__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      max__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      max__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        max__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        max__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        max__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  meanvar__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.953  bad_fs
+  meanvar__f32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma   bad_ma:2 bad_fs:1                    0.373  bad_fs
+  meanvar__f32__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.357  bad_fs
+  meanvar__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  meanvar__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  meanvar__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    meanvar__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    meanvar__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    meanvar__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  meanvar__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+  meanvar__f64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.948  bad_fs
+  meanvar__f64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.948  bad_fs
+  meanvar__f64__bad_ma__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000  bad_ma
+  meanvar__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  meanvar__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    meanvar__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    meanvar__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    meanvar__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  meanvar__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.974  bad_fs
+  meanvar__u32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.438  bad_fs
+  meanvar__u32__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.437  bad_fs
+  meanvar__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  meanvar__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  meanvar__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    meanvar__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    meanvar__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    meanvar__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+  meanvar__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+  meanvar__u64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.721  bad_fs
+  meanvar__u64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.727  bad_fs
+  meanvar__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  meanvar__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+  meanvar__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    meanvar__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    meanvar__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    meanvar__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      min__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      min__f32__bad_fs__O2  O2     3        bad_ma        bad_ma:2 bad_fs:1                    0.333        bad_ma            bad_ma:3                    0.107  bad_fs
+      min__f32__bad_fs__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.101  bad_fs
+      min__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      min__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      min__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        min__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        min__f32__good__O2  O2     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.005    good
+        min__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.002    good
+      min__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      min__f64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000          good              good:3                    0.388  bad_fs
+      min__f64__bad_fs__O3  O3     3        bad_fs          bad_fs:2 good:1                    0.667        bad_fs     bad_fs:2 good:1                    0.354  bad_fs
+      min__f64__bad_ma__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000  bad_ma
+      min__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      min__f64__bad_ma__O3  O3     3        bad_ma          bad_ma:2 good:1                    0.000        bad_ma            bad_ma:3                    0.011  bad_ma
+        min__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        min__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.002    good
+        min__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.001    good
+      min__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      min__u32__bad_fs__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.001  bad_fs
+      min__u32__bad_fs__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.001  bad_fs
+      min__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      min__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      min__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        min__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        min__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        min__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      min__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      min__u64__bad_fs__O2  O2     3          good good:1 bad_fs:1 bad_ma:1                    0.333          good     good:2 bad_ma:1                    0.068  bad_fs
+      min__u64__bad_fs__O3  O3     3          good          good:2 bad_fs:1                    0.333          good     good:2 bad_ma:1                    0.219  bad_fs
+      min__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      min__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      min__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.001  bad_ma
+        min__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        min__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        min__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.001    good
+   minmax__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   minmax__f32__bad_fs__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.070  bad_fs
+   minmax__f32__bad_fs__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.070  bad_fs
+   minmax__f32__bad_ma__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000  bad_ma
+   minmax__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   minmax__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     minmax__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     minmax__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     minmax__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   minmax__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   minmax__f64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000          good              good:3                    0.279  bad_fs
+   minmax__f64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000          good     good:2 bad_ma:1                    0.271  bad_fs
+   minmax__f64__bad_ma__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000  bad_ma
+   minmax__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   minmax__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     minmax__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     minmax__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     minmax__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   minmax__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   minmax__u32__bad_fs__O2  O2     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.001  bad_fs
+   minmax__u32__bad_fs__O3  O3     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.001  bad_fs
+   minmax__u32__bad_ma__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000  bad_ma
+   minmax__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   minmax__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     minmax__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     minmax__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     minmax__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+   minmax__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+   minmax__u64__bad_fs__O2  O2     3        bad_fs        bad_fs:2 bad_ma:1                    0.667        bad_ma     bad_ma:2 good:1                    0.064  bad_fs
+   minmax__u64__bad_fs__O3  O3     3        bad_fs        bad_fs:2 bad_ma:1                    0.667        bad_ma     bad_ma:2 good:1                    0.069  bad_fs
+   minmax__u64__bad_ma__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000  bad_ma
+   minmax__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+   minmax__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     minmax__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     minmax__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     minmax__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     poly__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+     poly__f32__bad_fs__O2  O2     3        bad_ma          bad_ma:2 good:1                    0.000          good     good:2 bad_ma:1                    0.008  bad_fs
+     poly__f32__bad_fs__O3  O3     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.001  bad_fs
+     poly__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     poly__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     poly__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+       poly__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+       poly__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+       poly__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     poly__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+     poly__f64__bad_fs__O2  O2     3        bad_fs bad_fs:1 bad_ma:1 good:1                    0.333          good     good:2 bad_ma:1                    0.063  bad_fs
+     poly__f64__bad_fs__O3  O3     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.020  bad_fs
+     poly__f64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     poly__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     poly__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+       poly__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+       poly__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+       poly__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     poly__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+     poly__u32__bad_fs__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.001  bad_fs
+     poly__u32__bad_fs__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma     bad_ma:2 good:1                    0.015  bad_fs
+     poly__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     poly__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     poly__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+       poly__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+       poly__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+       poly__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+     poly__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+     poly__u64__bad_fs__O2  O2     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.004  bad_fs
+     poly__u64__bad_fs__O3  O3     3          good          good:2 bad_fs:1                    0.333          good     good:2 bad_ma:1                    0.027  bad_fs
+     poly__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     poly__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+     poly__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+       poly__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+       poly__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+       poly__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      sum__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      sum__f32__bad_fs__O2  O2     3          good          good:2 bad_ma:1                    0.000          good     good:2 bad_ma:1                    0.190  bad_fs
+      sum__f32__bad_fs__O3  O3     3          good                   good:3                    0.000          good     good:2 bad_ma:1                    0.199  bad_fs
+      sum__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      sum__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      sum__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        sum__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        sum__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.011    good
+        sum__f32__good__O3  O3     3        bad_ma          bad_ma:2 good:1                    0.000        bad_ma     bad_ma:2 good:1                    0.058    good
+      sum__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      sum__f64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.809  bad_fs
+      sum__f64__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    0.799  bad_fs
+      sum__f64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      sum__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.001  bad_ma
+      sum__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.001  bad_ma
+        sum__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        sum__f64__good__O2  O2     3          good          good:2 bad_fs:1                    0.333          good              good:3                    0.108    good
+        sum__f64__good__O3  O3     3        bad_fs          bad_fs:2 good:1                    0.667          good     good:2 bad_fs:1                    0.308    good
+      sum__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      sum__u32__bad_fs__O2  O2     3        bad_ma          bad_ma:2 good:1                    0.000        bad_ma            bad_ma:3                    0.117  bad_fs
+      sum__u32__bad_fs__O3  O3     3        bad_ma          bad_ma:2 good:1                    0.000        bad_ma            bad_ma:3                    0.113  bad_fs
+      sum__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      sum__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      sum__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        sum__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        sum__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        sum__u32__good__O3  O3     3        bad_ma          bad_ma:2 good:1                    0.000        bad_ma     bad_ma:2 good:1                    0.060    good
+      sum__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+      sum__u64__bad_fs__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.231  bad_fs
+      sum__u64__bad_fs__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.230  bad_fs
+      sum__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      sum__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      sum__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+        sum__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+        sum__u64__good__O2  O2     3          good          good:2 bad_ma:1                    0.000          good              good:3                    0.109    good
+        sum__u64__good__O3  O3     3        bad_ma          bad_ma:2 good:1                    0.000          good              good:3                    0.078    good
+    sumsq__f32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    sumsq__f32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.117  bad_fs
+    sumsq__f32__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.112  bad_fs
+    sumsq__f32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    sumsq__f32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    sumsq__f32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      sumsq__f32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      sumsq__f32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      sumsq__f32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    sumsq__f64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    sumsq__f64__bad_fs__O2  O2     3          good          good:2 bad_fs:1                    0.333          good     good:2 bad_fs:1                    0.348  bad_fs
+    sumsq__f64__bad_fs__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.261  bad_fs
+    sumsq__f64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    sumsq__f64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    sumsq__f64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.003  bad_ma
+      sumsq__f64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      sumsq__f64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.001    good
+      sumsq__f64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+    sumsq__u32__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    sumsq__u32__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.105  bad_fs
+    sumsq__u32__bad_fs__O3  O3     3        bad_fs                 bad_fs:3                    1.000        bad_ma            bad_ma:3                    0.102  bad_fs
+    sumsq__u32__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    sumsq__u32__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    sumsq__u32__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      sumsq__u32__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      sumsq__u32__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.001    good
+      sumsq__u32__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.001    good
+    sumsq__u64__bad_fs__O0  O0     3        bad_fs                 bad_fs:3                    1.000        bad_fs            bad_fs:3                    1.000  bad_fs
+    sumsq__u64__bad_fs__O2  O2     3        bad_fs                 bad_fs:3                    1.000          good     good:2 bad_ma:1                    0.221  bad_fs
+    sumsq__u64__bad_fs__O3  O3     3        bad_fs        bad_fs:2 bad_ma:1                    0.667          good              good:3                    0.213  bad_fs
+    sumsq__u64__bad_ma__O0  O0     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    sumsq__u64__bad_ma__O2  O2     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+    sumsq__u64__bad_ma__O3  O3     3        bad_ma                 bad_ma:3                    0.000        bad_ma            bad_ma:3                    0.000  bad_ma
+      sumsq__u64__good__O0  O0     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      sumsq__u64__good__O2  O2     3          good                   good:3                    0.000          good              good:3                    0.000    good
+      sumsq__u64__good__O3  O3     3          good                   good:3                    0.000          good              good:3                    0.000    good
+
+wrote results/partb_runs_pred.csv
